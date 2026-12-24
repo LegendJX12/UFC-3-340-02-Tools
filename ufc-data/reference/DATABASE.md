@@ -28,7 +28,7 @@ See `reference/README.md` for where each file is, and `reference/HANDOFF.md` for
 | grf_guide_links | One row per plot file: plot number, guide figure, sub-curve, link level, page, caption, notes |
 | equation_check | Numbered OCR equations compared with the PDF text: status match / close / differ / no-pdf-line |
 | equation_lines | Line-level check of each numbered equation against the PDF text |
-| equation_review | Hand-checked findings (291), with the correct text from the PDF |
+| equation_review | Hand-checked findings (293), with the correct text from the PDF |
 | equations | **One checked LaTeX form per numbered equation** (559): corrected from the PDF where the OCR was wrong, otherwise OCR; original OCR kept in `ocr_latex` |
 | equation_status | One verdict per numbered equation: ok (automatic / checked by eye / minor slip), error, missed, check operator |
 | formula_issues | OCR formula error patterns as found in the raw OCR: thousands comma read as decimal point, lost minus in powers of ten |

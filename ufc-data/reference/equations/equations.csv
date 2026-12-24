@@ -227,7 +227,7 @@ number,batch,page,latex,source,verdict,reason,latex_ok
 4-17,20,3,p^{\prime}=A_{s}^{\prime}/(b d),OCR,ok (automatic),,1
 4-18,20,4,"p-p'\geq 0.85K_{1}(f'_{dc}d'/f_{ds}d)\left[87,000/(87,000-f_{ds})\right]",corrected from PDF,missed,OCR missed (equation number not captured): read from the rendered PDF page,1
 4-19,20,4,M_{u}=A_{s}f_{ds}d_{c}/b,corrected from PDF,missed,OCR missed (equation number not captured): read from the rendered PDF page,1
-4-20,20,4,p_{s}=p_{c}^{\prime}=A/(b d),OCR,ok (automatic),,1
+4-20,20,4,p_{s}=p_{c}^{\prime}=A/(b d),OCR,ok (checked by eye),,1
 4-21,20,5,v_{u}=V_{u}/bd,corrected from PDF,ok (minor slip),OCR minor slip; OCR line was paired wrongly: held 4-22,1
 4-22,20,5,v_{u}=V_{u}/b d_{c},OCR,ok (automatic),,1
 4-23a,20,6,v_{c}=2\left(f_{d c}^{\prime}\right)^{1/2},OCR,ok (automatic),,1
@@ -297,7 +297,7 @@ number,batch,page,latex,source,verdict,reason,latex_ok
 4-88,20,52,C=C_{C}-C_{L}/2,OCR,ok (automatic),,1
 4-89,20,52,C=C_{C}-C_{S}/2-C_{L}/2,OCR,ok (automatic),,1
 4-90,20,53,r_{avail}=r_{u}-r_{DL}\frac{f_{ds}}{f_{y}},corrected from PDF,ok (minor slip),OCR minor slip (name/prime check): stray accent,1
-4-91,20,53,\theta_{m}=\tan^{-1}\left(\frac{X_{m}-X_{DL}}{L_{s}}\right),corrected from PDF,ok (minor slip),OCR minor slip,1
+4-91,20,53,\Theta_{m}=\tan^{-1}\left(\frac{X_{m}-X_{DL}}{L_{s}}\right),corrected from PDF,ok (minor slip),OCR minor slip,1
 4-92,20,55,P=r_{u}\Sigma A+r_{u}c^{2},corrected from PDF,missed,OCR missed (equation number not captured): read from the rendered PDF page,1
 4-93,20,56,M_{x}=(V_{4}-V_{2})(c/2),corrected from PDF,missed,OCR missed (equation number not captured): read from the rendered PDF page,1
 4-94,20,56,M_{y}=(V_{1}-V_{3})(c/2),corrected from PDF,missed,OCR missed (equation number not captured): read from the rendered PDF page,1
@@ -306,8 +306,8 @@ number,batch,page,latex,source,verdict,reason,latex_ok
 4-97,21,13,\frac{{{i}_{b}}^{2}H}{{{p}_{H}}{{d}_{c}}^{3}{{f}_{d s}}}=C,OCR,ok (checked by eye),,1
 4-98a,21,15,i_{b}^{2}=2\left(225d_{c}\right)\left(K_{LM}\right)_{u}\left[\frac{10p_{V}d_{c}^{2}f_{ds}}{y^{2}}\right]L\tan12^{\circ}+\frac{\left(K_{LM}\right)_{u}}{0.66}\left[\frac{2p_{V}d_{c}^{2}f_{ds}}{H^{2}}\right]\left[Y\tan12^{\circ}+\left(H-y\right)\tan\gamma-L\tan12^{\circ}\right],corrected from PDF,error,OCR error (name/prime check): p_V read as p_v; table held only the second line,1
 4-98b,21,15,i_{b}^{2}=2\left(225d_{c}\right)p_{V}d_{c}^{2}f_{ds}\tan12^{\circ}\left[\frac{10\left(K_{LM}\right)_{u}L}{y^{2}}+\frac{3\left(K_{LM}\right)_{u}^{2}}{H^{2}}\left(y-L+\frac{\left(H-y\right)\tan\gamma}{\tan12^{\circ}}\right)\right],corrected from PDF,error,OCR error (name/prime check): p_V read as p_v,1
-4-98c,21,15,\frac{i_{b}^{2}H}{p_{H}d_{c}^{3}f_{ds}}=450\left(\frac{p_{V}}{p_{H}}\right)\tan12^{\circ}\left[\frac{10\left(K_{LM}\right)_{u}\left(L/H\right)}{\left(y/H\right)^{2}}+3\left(K_{LM}\right)_{u}^{2}\left[\frac{Y}{H}-\frac{L}{H}+\left(1-\frac{Y}{H}\right)\frac{\tan\gamma}{\tan12^{\circ}}\right]\right],corrected from PDF,error,OCR error,1
-4-99,21,15,\frac{i_{b}^{2}H}{p_{H}d_{c}^{3}f_{ds}}=287\left(\frac{p_{V}}{p_{H}}\right)\left[\frac{3.33\left(K_{LM}\right)_{u}\left(L/H\right)}{\left(y/H\right)^{2}}+4.70\left(K_{LM}\right)_{u}\left[\frac{Y}{H}-\frac{L}{H}+4.70\left(1-\frac{Y}{H}\right)\tan\gamma\right]\right],corrected from PDF,error,OCR error,1
+4-98c,21,15,\frac{i_{b}^{2}H}{p_{H}d_{c}^{3}f_{ds}}=450\left(\frac{p_{V}}{p_{H}}\right)\tan12^{\circ}\left[\frac{10\left(K_{LM}\right)_{u}\left(L/H\right)}{\left(y/H\right)^{2}}+3\left(K_{LM}\right)_{u}^{2}\left[\frac{Y}{H}-\frac{L}{H}+\left(1-\frac{Y}{H}\frac{\tan\gamma}{\tan12^{\circ}}\right)\right]\right],corrected from PDF,error,OCR error,1
+4-99,21,15,\frac{i_{b}^{2}H}{p_{H}d_{c}^{3}f_{ds}}=287\left(\frac{p_{V}}{p_{H}}\right)\frac{3.33\left(K_{LM}\right)_{u}\left(L/H\right)}{\left(y/H\right)^{2}}+4.70\left(K_{LM}\right)_{u}\left[\frac{Y}{H}-\frac{L}{H}+4.70\left(1-\frac{Y}{H}\right)\tan\gamma\right],corrected from PDF,error,OCR error,1
 4-100,21,16,\gamma=12^{\circ}-\tan^{-1}\left(\frac{0.2126}{y/L}\right),OCR,ok (automatic),,1
 4-101,21,16,\frac{i_{b}^{2}H}{p_{H}d_{c}^{3}f_{ds}}=957\left(\frac{p_{V}}{p_{H}}\right)\left(K_{LM}\right)_{u}\frac{\left(L/H\right)}{\left(y/H\right)^{2}},OCR,ok (checked by eye),,1
 4-102,21,16,\frac{{{i_{b}}^{2}}H}{{{p_{H}}{d_{c}}^{3}}{{f_{d s}}}}={C_{1}},OCR,ok (automatic),,1

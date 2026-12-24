@@ -227,7 +227,7 @@ number,batch,page,verdict,correct_text_from_pdf
 4-17,20,3,ok (automatic),
 4-18,20,4,missed,"p-p'\geq 0.85K_{1}(f'_{dc}d'/f_{ds}d)\left[87,000/(87,000-f_{ds})\right]"
 4-19,20,4,missed,M_{u}=A_{s}f_{ds}d_{c}/b
-4-20,20,4,ok (automatic),
+4-20,20,4,ok (checked by eye),
 4-21,20,5,ok (minor slip),
 4-22,20,5,ok (automatic),
 4-23a,20,6,ok (automatic),
@@ -306,8 +306,8 @@ number,batch,page,verdict,correct_text_from_pdf
 4-97,21,13,ok (checked by eye),
 4-98a,21,15,error,i_{b}^{2}=2\left(225d_{c}\right)\left(K_{LM}\right)_{u}\left[\frac{10p_{V}d_{c}^{2}f_{ds}}{y^{2}}\right]L\tan12^{\circ}+\frac{\left(K_{LM}\right)_{u}}{0.66}\left[\frac{2p_{V}d_{c}^{2}f_{ds}}{H^{2}}\right]\left[Y\tan12^{\circ}+\left(H-y\right)\tan\gamma-L\tan12^{\circ}\right]
 4-98b,21,15,error,i_{b}^{2}=2\left(225d_{c}\right)p_{V}d_{c}^{2}f_{ds}\tan12^{\circ}\left[\frac{10\left(K_{LM}\right)_{u}L}{y^{2}}+\frac{3\left(K_{LM}\right)_{u}^{2}}{H^{2}}\left(y-L+\frac{\left(H-y\right)\tan\gamma}{\tan12^{\circ}}\right)\right]
-4-98c,21,15,error,i_b^2 H/(p_H d_c^3 f_ds) = 450 (p_V/p_H) tan12° [10(K_LM)_u (L/H)/(y/H)^2 + 3(K_LM)_u^2 [Y/H - L/H + (1 - Y/H) tanγ/tan12°]]
-4-99,21,15,error,i_b^2 H/(p_H d_c^3 f_ds) = 287 (p_V/p_H) [3.33 (K_LM)_u (L/H)/(y/H)^2 + 4.70 (K_LM)_u [Y/H - L/H + 4.70 (1 - Y/H) tanγ]]
+4-98c,21,15,error,i_b^2 H/(p_H d_c^3 f_ds) = 450 (p_V/p_H) tan12° [10(K_LM)_u (L/H)/(y/H)^2 + 3(K_LM)_u^2 [Y/H - L/H + (1 - (Y/H)(tanγ/tan12°))]]
+4-99,21,15,error,i_b^2 H/(p_H d_c^3 f_ds) = 287 (p_V/p_H) 3.33 (K_LM)_u (L/H)/(y/H)^2 + 4.70 (K_LM)_u [Y/H - L/H + 4.70 (1 - Y/H) tanγ]
 4-100,21,16,ok (automatic),
 4-101,21,16,ok (checked by eye),
 4-102,21,16,ok (automatic),
