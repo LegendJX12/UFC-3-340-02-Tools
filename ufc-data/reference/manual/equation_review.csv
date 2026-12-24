@@ -233,3 +233,45 @@ equation,batch,page,checked_in,finding,ocr_text,correct_text_from_pdf,note
 4-127,22,10,PDF comparison,OCR ERROR,"double bar on the left, bar on i_ba on the right",\overline{i}_{ba}=\frac{i_{ba}}{W^{1/3}},Only the left side (scaled impulse) has a bar in the PDF.
 4-128,22,10,PDF comparison,OCR ERROR,"double bar on the left, bar on i_a on the right",\overline{i}_{a}=\frac{i_{a}}{W^{1/3}},Only the left side (scaled impulse) has a bar in the PDF.
 6-15,32,3,PDF comparison,minor (OCR usable),ā=(A_ps f_ps+A_s f_dy)/(0.85 f'dc b),a=\frac{\left(A_{ps}f_{ps}+A_{s}f_{dy}\right)}{0.85f_{dc}^{\prime}b},stray bar on a
+2-3,2,42,PDF comparison,OCR ERROR,0\leq A_{f}\lambda^{2/3}\leq0.022,0\leq A_{f}/V^{2/3}\leq0.022,/V read as lambda
+2-11,2,51,PDF comparison,OCR ERROR,t_{r f}=2i_{r u}/P_{r u},t_{rf}=2i_{r\alpha}/P_{r\alpha},subscript r-alpha read as ru
+2-35,7,44,PDF comparison,minor (OCR usable),W_{c}=W_{C O}+W_{C I}+W_{A} W_{c}=W_{C O}+W_{C I}+W_{A},W_{c}=W_{CO}+W_{CI}+W_{A},equation repeated twice
+2-57,7,54,PDF comparison,OCR ERROR,v(T_{3})=\int(T_{3}/t_{a})d t=\frac{A}{M}\int(T_{3}/t_{a})p(t)d t=\frac{A}{M}i_{d},"v\left(T_{3}\right)=\int\left(T_{3}/t_{a}\right)a\,dt=\frac{A}{M}\int\left(T_{3}/t_{a}\right)p\left(t\right)dt=\frac{A}{M}i_{d}",acceleration a lost in the first integral
+3-3,11,34,PDF comparison,OCR ERROR,\Sigma M_{N}+\Sigma M_{o}=R c=r_{u}A c,\Sigma M_{N}+\Sigma M_{p}=Rc=r_{u}Ac,M_p read as M_o
+3-6,11,35,PDF comparison,OCR ERROR,C_{I}=\gamma/3,C_{I}=y/3,y read as gamma
+3-18,11,37,PDF comparison,OCR ERROR,\Sigma M_{N}+\Sigma M_{n}=r_{u}A c+M_{c},\Sigma M_{N}+\Sigma M_{p}=r_{u}Ac+M_{c},M_p read as M_n
+3-36,11,43,PDF comparison,OCR ERROR,K_{E}=r_{u}X_{E},K_{E}=r_{u}/X_{E},division sign lost
+3-38,11,44,PDF comparison,OCR ERROR,V_{s V}=3r_{u}\gamma/5,V_{sV}=3r_{u}y/5,y read as gamma
+3-44b,13,4,PDF comparison,OCR ERROR,\phi(x)=2x/L,\phi\left(x\right)=2x/L\quad x<L/2,condition x < L/2 lost
+3-47,13,5,PDF comparison,OCR ERROR,K_{M}=M_{F}/M,K_{M}=M_{E}/M,M_E read as M_F
+3-50,13,6,PDF comparison,OCR ERROR,K_{R}=R_{F}/R,K_{R}=R_{E}/R,R_E read as R_F
+3-52b,13,7,PDF comparison,OCR ERROR,F-R=(K_M/K_I)\mathrm{Ma},F-R=\left(K_{M}/K_{L}\right)Ma,K_L read as K_I
+3-54,13,7,PDF comparison,OCR ERROR,f-r=K_{IM}ma=m_{e}a,f-r=K_{LM}ma=m_{e}a,K_LM read as K_IM
+3-86a,13,28,PDF comparison,minor (OCR usable),\boldsymbol{\mathsf{Y}}=\boldsymbol{\mathsf{e}}^{I n Y},Y=e^{\ln Y},ln read as In
+3-97,13,32,PDF comparison,minor (OCR usable),t_{m}(appox)=\frac{i_{b}}{r_{u}}\left[3-\frac{m_{u}}{2m_{a}}\right]+\frac{1}{r_{u}}\left[\frac{m_{u}}{2m_{a}}-1\right]\left[9i_{b}^{2}-6m_{a}r_{u}X_{E}\right]^{1/2},t_{m}\left(approx\right)=\frac{i_{b}}{r_{u}}\left[3-\frac{m_{u}}{2m_{a}}\right]+\frac{1}{r_{u}}\left[\frac{m_{u}}{2m_{a}}-1\right]\left[9i_{b}^{2}-6m_{a}r_{u}X_{E}\right]^{1/2},approx read as appox
+4-15,20,3,PDF comparison,OCR ERROR,M_{u}=f(A_{s}-A_{s}^{\prime})f_{d s}/b/(d-(a/2))+(A_{s}^{\prime}f_{d s}/b)(d-d^{\prime}),M_{u}=\left[\left(A_{s}-A_{s}^{\prime}\right)f_{ds}/b\right]\left[d-\left(a/2\right)\right]+\left(A_{s}^{\prime}f_{ds}/b\right)\left(d-d^{\prime}\right),square brackets read as f and /
+4-75,20,48,PDF comparison,OCR ERROR,E=\Sigma m\Theta I,E=\Sigma m\Theta l,l (length) read as I
+4-80,20,48,PDF comparison,OCR ERROR,\Sigma W=2(r_{u}\Delta V6)(32l^{2}-4l x+c x-4c l-c^{2}),\Sigma W=2\left(r_{u}\Delta/6\right)\left(32l^{2}-4lx+cx-4cl-c^{2}\right),/6 read as V6
+4-83,20,49,PDF comparison,OCR ERROR,\sum E=2\Delta m\left[\frac{13I}{x}-\frac{1}{2}+\frac{18I-3.5x}{4I-x-c}\right],\sum E=2\Delta m\left[\frac{13l}{x}-\frac{1}{2}+\frac{18l-3.5x}{4l-x-c}\right],l (length) read as I
+4-117,21,23,PDF comparison,OCR ERROR,v_{u}=C_{d}\rho f_{d s},v_{u}=C_{d}pf_{ds},p read as rho
+4-118,21,23,PDF comparison,OCR ERROR,v_{u H}=C_{H}\rho_{H}f_{d s},v_{uH}=C_{H}p_{H}f_{ds},p_H read as rho_H
+4-122,21,25,PDF comparison,OCR ERROR,V_{s V}=C_{s V}\frac{p_{v}d_{c}^{2}f_{d s}}{H},V_{sV}=C_{sV}\frac{p_{V}d_{c}^{2}f_{ds}}{H},p_V read as p_v
+4-148,22,25,PDF comparison,OCR ERROR,A_{(t)V}=\frac{\left(\boldsymbol{v}_{(t u)V}-\boldsymbol{v}_{t c}\right)b^{2}h s}{3\phi\alpha_{t}b_{t}h_{t}f_{d v}},A_{(t)V}=\frac{\left(v_{(tu)V}-v_{tc}\right)b^{2}hs}{3\phi\alpha_{t}b_{t}h_{t}f_{dy}},f_dy read as f_dv
+4-153,22,30,PDF comparison,OCR ERROR,T=A_{s c}f_{d v},T=A_{sc}f_{dy},f_dy read as f_dv
+4-160,22,37,PDF comparison,OCR ERROR,P_{u}=\frac{A_{s}f_{dy}}{\frac{e}{2d-h}+0.5}+\frac{bhf_{dc}}{\frac{3he}{d^{2}}+1.18},P_{u}=\frac{A_{s}f_{dy}}{\frac{e}{2d-h}+0.5}+\frac{bhf_{dc}^{\prime}}{\frac{3he}{d^{2}}+1.18},prime lost on f'dc
+4-162,22,39,PDF comparison,OCR ERROR,P_{u}=0.85f_{dc}^{'}bd\left[1-p-\frac{e^{'}}{d}+\left[\left(1-\frac{e^{'}}{d}\right)^2+2p\left(m-1\left(2-\frac{h}{d}\right)+\frac{e^{'}}{d}\right)\right]^{1/2}\right],P_{u}=0.85f_{dc}^{\prime}bd\left[1-p-\frac{e^{\prime}}{d}+\left[\left(1-\frac{e^{\prime}}{d}\right)^{2}+2p\left(\left(m-1\right)\left(2-\frac{h}{d}\right)+\frac{e^{\prime}}{d}\right)\right]^{1/2}\right],bracket after (m - 1) lost
+4-191,23,13,PDF comparison,minor (OCR usable),\frac{{{i}_{b}}^{2}}{2m_{u}}={{r}_{u}}{{X}_{u}}+\frac{m_{u}{{v}_{f}}^{2}}{2}=,\frac{i_{b}^{2}}{2m_{u}}=r_{u}X_{u}+\frac{m_{u}v_{f}^{2}}{2},stray = at the end
+4-208,23,35,PDF comparison,OCR ERROR,X_{s}=1.188~D^{-}d^{-}I n\left(1+2.16\times10^{-3}~v_{s}^{2}\right),X_{s}=1.188D\cdot d\cdot\ln\left(1+2.16\times10^{-3}v_{s}^{2}\right),multiplication dots read as minus superscripts; ln read as In
+5-8,27,36,PDF comparison,OCR ERROR,M_{\rho}=f_{d s}Z F,M_{p}=f_{ds}Z,M_p read as M_rho; stray F
+5-10,27,37,PDF comparison,OCR ERROR,K_{E}=163E/L^{3},K_{E}=163EI/L^{3},I lost
+5-12,27,37,PDF comparison,OCR ERROR,K_{E}=143E/L^{3},K_{E}=143EI/L^{3},I lost
+5-14,27,37,PDF comparison,OCR ERROR,K_{E}=300E/L^{3},K_{E}=300EI/L^{3},I lost
+5-20,27,42,PDF comparison,OCR ERROR,\beta\frac{I_{cr}}{r_{y}}=\frac{1375}{f_{ds}}+25\mathrm{when}1.0\geq\frac{M}{M_{p}}>-0.5,\beta\frac{l_{cr}}{r_{y}}=\frac{1375}{f_{ds}}+25\ \text{when}\ 1.0\geq\frac{M}{M_{p}}>-0.5,l_cr read as I_cr
+5-43,28,34,PDF comparison,OCR ERROR,"{F_{a}=} {{}\frac{\left(1-\left(K I/r\right)^{2}/2C_{c}^{2}\right)f_{d s}}{5/3+3\left(K I/r\right)/\left(8C_{c}\right)-\left(K I/r\right)^{3}/\left(8C_{c}^{3}\right)},\mathrm{a n d}}",F_{a}=\frac{\left(1-\left(Kl/r\right)^{2}/2C_{c}^{2}\right)f_{ds}}{5/3+3\left(Kl/r\right)/\left(8C_{c}\right)-\left(Kl/r\right)^{3}/\left(8C_{c}^{3}\right)},l (length) read as I
+5-64,29,7,PDF comparison,minor (OCR usable),\chi=0.30~W_{f}{}^{0.33}~V_{s}{}^{1.22},x=0.30W_{f}^{0.33}V_{s}^{1.22},x read as chi
+6-26,32,7,PDF comparison,OCR ERROR,I_{a}=(I_{a}+I_{c})/2,I_{a}=\left(I_{g}+I_{c}\right)/2,I_g read as I_a
+6-33,32,37,PDF comparison,OCR ERROR,w_{i}=T_{L}/I_{m},w_{i}=T_{I}/I_{m},T_I read as T_L. Printed T_I; probably the angular impulsive load T_i of 6-32. Printed w_i is the angular velocity. Kept as printed.
+6-38a,33,5,PDF comparison,minor (OCR usable),r_{\mathrm{e f f}}=r_{u}=C_{r}(t/b)^{2}\rho s i,r_{eff}=r_{u}=C_{r}\left(t/b\right)^{2}\ \text{psi},unit psi read as rho s i
+6-43,33,6,PDF comparison,minor (OCR usable),r_{\mathrm{e f f}}=0.4(r_{1}+r_{2}+r_{3}+r_{4}+0.5r_{u})\rho s i,r_{eff}=0.4\left(r_{1}+r_{2}+r_{3}+r_{4}+0.5r_{u}\right)\ \text{psi},unit psi read as rho s i
+6-48,33,8,PDF comparison,minor (OCR usable),"V_{y}=C_{y}r_{u}b\sin{(\pi y/a)}+r_{u}w,I b/i n","V_{y}=C_{y}r_{u}b\sin\left(\pi y/a\right)+r_{u}w,\ \text{lb/in}",unit lb/in read as I b/in
+6-49,33,9,PDF comparison,minor (OCR usable),"R=C_{R}r_{u}b^{2},I b","R=C_{R}r_{u}b^{2},\ \text{lb}",unit lb read as I b
