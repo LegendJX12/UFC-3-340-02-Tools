@@ -173,7 +173,7 @@ number,batch,page,verdict,correct_text_from_pdf
 3-67,13,16,ok (automatic),
 3-68,13,16,error,a_t = 1/(m + (cΔt)/2) [F - R - c[v_{t-1} + Δt a_{t-1}/2]]
 3-69,13,17,ok (automatic),
-3-70,13,17,ok (automatic),
+3-70,13,17,ok (minor slip),
 3-71a,13,17,ok (checked by eye),
 3-71b,13,17,ok (checked by eye),
 3-72,13,17,ok (checked by eye),
@@ -260,11 +260,11 @@ number,batch,page,verdict,correct_text_from_pdf
 4-51,20,42,ok (automatic),
 4-52,20,43,ok (automatic),
 4-53,20,43,error,m_{2}^{+}=0.40\left(0.63-0.28\alpha_{ecH}^{\prime}\right)M_{OH}/\left(L-H/2\right)
-4-54,20,43,ok (automatic),
-4-55,20,43,ok (automatic),
+4-54,20,43,error,m_{3}^{-}=0.25\left(0.75-0.10\alpha_{ecH}^{\prime}\right)M_{OH}/\left(L-H/2\right)
+4-55,20,43,error,m_{4}^{-}=0.25\left(0.65\right)M_{OH}/\left(L-H/2\right)
 4-56,20,43,ok (automatic),
 4-57,20,43,ok (automatic),
-4-58,20,43,ok (automatic),
+4-58,20,43,error,m_{7}^{-}=0.75\left(0.75-0.10\alpha_{ecH}^{\prime}\right)M_{OH}/\left(H/2\right)
 4-59,20,43,ok (automatic),
 4-60,20,43,ok (automatic),
 4-61,20,43,ok (automatic),
@@ -335,8 +335,8 @@ number,batch,page,verdict,correct_text_from_pdf
 4-124,22,10,ok (automatic),
 4-125,22,10,ok (checked by eye),
 4-126,22,10,ok (checked by eye),
-4-127,22,10,ok (checked by eye),
-4-128,22,10,ok (checked by eye),
+4-127,22,10,error,\overline{i}_{ba}=\frac{i_{ba}}{W^{1/3}}
+4-128,22,10,error,\overline{i}_{a}=\frac{i_{a}}{W^{1/3}}
 4-129,22,17,ok (automatic),
 4-130,22,17,error,a=\frac{A_{s}f_{ds}}{0.85bf_{dc}^{\prime}}
 4-131,22,17,ok (automatic),
@@ -512,7 +512,7 @@ number,batch,page,verdict,correct_text_from_pdf
 6-12,31,35,ok (automatic),
 6-13,31,36,ok (automatic),
 6-14,32,3,error,M_u = A_ps f_ps (d_p - a/2) + A_s f_dy (d - a/2)
-6-15,32,3,ok (automatic),
+6-15,32,3,ok (minor slip),
 6-16,32,4,error,f_{ps}=f_{pu}\left\{1-\frac{\gamma_{p}}{\beta_{1}}\left[p_{p}\frac{f_{pu}}{f_{dc}^{\prime}}+\frac{df_{dy}}{d_{p}f_{dc}^{\prime}}\left(p-p^{\prime}\right)\right]\right\}
 6-17,32,4,error,p_{p}=A_{ps}/bd_{p}
 6-18,32,4,ok (automatic),
