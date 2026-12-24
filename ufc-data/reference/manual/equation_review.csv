@@ -207,3 +207,7 @@ equation,batch,page,checked_in,finding,ocr_text,correct_text_from_pdf,note
 5-63,29,3,missing-equation check,OCR MISSED,,f_{d}=1.7(DIF)f_{s},equation number not captured by OCR; read from rendered page
 6-10,31,34,missing-equation check,OCR MISSED,,I_{a}=\frac{I_{n}+I_{c}}{2},equation number not captured by OCR; read from rendered page
 6-50,33,10,missing-equation check,OCR MISSED,,r_{s}=0.876r_{u},equation number not captured by OCR; read from rendered page
+2-50,7,50,PDF comparison,OCR ERROR,t_c=0.75(d_i+2t_c)-0.5d_i,t_{c}^{\prime}=0.75\left(d_{i}+2t_{c}\right)-0.5d_{i}^{\prime},primes lost on t'_c and d'_i
+2-72,7,59,PDF comparison,pairing (OCR correct),v_y=v_o sin α_o (2-73 paired by mistake),v_{x}=v_{o}\cos\alpha_{o},OCR block holds 2-72 and 2-73 as two lines; the 2-73 line was used for both.
+2-66,7,57,PDF comparison,PDF text split (OCR correct),V_o=(1000/12)[T/p_f]^{1/2}[...],V_o = (1000/12) [T/p_f]^1/2 [C_1 + (C_2 i b_f / (A [ρ_f T]^1/2)) (2L_f/b_f)^0.3],"Typo in the published guide: the first bracket prints p_f where the fragment mass density ρ_f is meant (as in the second bracket and the symbol list). Kept as printed; use ρ_f in calculations. PDF text layer splits 0.3 into ""0 3""."
+2-70,7,59,PDF comparison,PDF text split (OCR correct),a_x=A_D C_D ä_o [v_x^2+v_y^2] cos α/2M,a_x = A_D C_D ä_o [v_x^2 + v_y^2] cos α/2M,Typo in the published guide: prints ä_o where the air density ρ_o is meant (as in 2-71 and the symbol list). Kept as printed; use ρ_o in calculations. PDF text layer drops α.
