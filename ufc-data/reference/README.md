@@ -11,8 +11,8 @@ Open items and how things were checked: `HANDOFF.md`. Database tables and exampl
 | `missing_data.csv` | output | Every figure and table with its data status; filter `MISSING DATA` for what is still missing |
 | `index/UFC_3-340-02_index.xlsx` | input | Index of sections, figures, tables, equations with batch file and page |
 | `manual/` | **hand-checked input** | Corrections made by reading the PDF. **Scripts read these but never overwrite them.** |
-| `manual/equation_corrections.csv` | hand-checked | Correct LaTeX for 272 numbered equations the OCR got wrong |
-| `manual/equation_review.csv` | hand-checked | Finding for each equation checked by eye (276) |
+| `manual/equation_corrections.csv` | hand-checked | Correct LaTeX for 283 numbered equations the OCR got wrong |
+| `manual/equation_review.csv` | hand-checked | Finding for each equation checked by eye (291) |
 | `manual/formula_manual_fixes.csv` | hand-checked | 91 fix rules for worked-example formulas |
 | `manual/table_pages.csv` | hand-checked | Which OCR table block(s) make up each of the 85 tables; data or formula table; notes |
 | `manual/tables/` | hand-checked | Tables typed or read by hand: 4 data tables (3-15, 4-8, 5-4, 6-7) and the 40 formula tables, with a README |

@@ -4,7 +4,7 @@ number,batch,page,verdict,correct_text_from_pdf
 2-3,2,42,error,0\leq A_{f}/V^{2/3}\leq0.022
 2-4,2,43,missed,t_{g}=2i_{g}/P_{g}
 2-5,2,44,ok (automatic),
-2-6,2,49,ok (automatic),
+2-6,2,49,ok (minor slip),
 2-7,2,50,missed,t_{of}^{-}=2i^{-}/P^{-}
 2-8,2,50,ok (automatic),
 2-10,2,51,ok (automatic),
@@ -14,7 +14,7 @@ number,batch,page,verdict,correct_text_from_pdf
 2-13,2,57,ok (automatic),
 2-14,2,57,ok (automatic),
 2-15,2,59,ok (automatic),
-2-16,2,59,ok (automatic),
+2-16,2,59,ok (minor slip),
 2-17,2,59,ok (checked by eye),
 2-18,2,59,ok (checked by eye),
 2-19,2,59,ok (checked by eye),
@@ -45,7 +45,7 @@ number,batch,page,verdict,correct_text_from_pdf
 2-44,7,46,ok (automatic),
 2-45,7,47,missed,M_{A}=At_{c}\frac{\left[d_{i}+t_{c}\right]^{3/2}}{d_{i}}\left[1+\frac{W}{2W_{c}}\right]^{1/2}
 2-46,7,48,ok (minor slip),
-2-47,7,48,ok (automatic),
+2-47,7,48,error,k_{v}=0.5\left(A/W_{f}\right)\rho_{a}C_{D}
 2-48,7,49,missed,v_{s}=v_{o}e^{-\left[.004R_{f}/W_{f}^{1/3}\right]}
 2-49,7,50,error,d_i' = [1.25 (d_i + 2t_c)^2 + d_i^2]^1/2
 2-50,7,50,error,t_{c}^{\prime}=0.75\left(d_{i}+2t_{c}\right)-0.5d_{i}^{\prime}
@@ -98,9 +98,9 @@ number,batch,page,verdict,correct_text_from_pdf
 3-3,11,34,error,\Sigma M_{N}+\Sigma M_{p}=Rc=r_{u}Ac
 3-10,11,35,ok (automatic),
 3-11,11,35,ok (automatic),
-3-12,11,35,ok (automatic),
+3-12,11,35,error,C_{II}=\left(1/3\right)\left(L/2\right)\left[2\left(H-y\right)+H\right]/\left(H+H-y\right)=\left[L\left(3H-2y\right)\right]/6\left(2H-y\right)
 3-13,11,35,ok (automatic),
-3-14,11,35,ok (automatic),
+3-14,11,35,ok (checked by eye),
 3-15,11,35,ok (automatic),
 3-4,11,35,ok (automatic),
 3-5,11,35,ok (automatic),
@@ -142,13 +142,13 @@ number,batch,page,verdict,correct_text_from_pdf
 3-44,13,4,ok (checked by eye),
 3-44b,13,4,error,\phi\left(x\right)=2x/L\quad x<L/2
 3-45a,13,4,ok (automatic),
-3-45b,13,4,ok (automatic),
+3-45b,13,4,ok (minor slip),
 3-46,13,4,ok (automatic),
 3-47,13,5,error,K_{M}=M_{E}/M
 3-48a,13,5,error,K_E = ½ M_E (ω δmax)^2 = ½ ∫_0^L m(x)[ω δ(x)]^2 dx
 3-48b,13,5,ok (automatic),
 3-49a,13,6,error,K_E = ½ M_E (ω δmax)^2 = ½ Σ_{r=1}^{i} M_r (ω δ_r)^2
-3-49b,13,6,ok (automatic),
+3-49b,13,6,ok (minor slip),
 3-50,13,6,error,K_{R}=R_{E}/R
 3-51,13,6,ok (automatic),
 3-52a,13,7,ok (automatic),
@@ -184,7 +184,7 @@ number,batch,page,verdict,correct_text_from_pdf
 3-76b,13,19,ok (minor slip),
 3-77a,13,19,ok (checked by eye),
 3-77b,13,19,ok (checked by eye),
-3-78,13,20,ok (automatic),
+3-78,13,20,ok (checked by eye),
 3-79a,13,21,ok (automatic),
 3-79b,13,21,ok (automatic),
 3-80,13,25,ok (automatic),
@@ -284,8 +284,8 @@ number,batch,page,verdict,correct_text_from_pdf
 4-75,20,48,error,E=\Sigma m\Theta l
 4-76,20,48,error,E = Σ m_x θ_x l_y + Σ m_y θ_y l_x
 4-77,20,48,error,Σ r_u A δ = Σ m_x θ_x l_y + Σ m_y θ_y l_x
-4-78,20,48,ok (automatic),
-4-79,20,48,ok (automatic),
+4-78,20,48,error,W_{I}=W_{III}=r_{u}x\left(L-x\right)\left(\Delta/2\right)+r_{u}x\left(x/2\right)\left(\Delta/3\right)
+4-79,20,48,error,W_{II}=W_{IV}=r_{u}c\left(L-x-c\right)\left(\Delta/2\right)+r_{u}\left(L-x-c\right)\left[\left(L-x-c\right)/2\right]\left(2\Delta/3\right)
 4-80,20,48,error,\Sigma W=2\left(r_{u}\Delta/6\right)\left(32l^{2}-4lx+cx-4cl-c^{2}\right)
 4-81,20,49,error,"E_I = E_III = [(2/3) m x/2 + m(L - x/2)] θ_A + ... (l = length, not I)"
 4-82,20,49,error,E_II = E_IV = [3ml + 2m(L - x - l)] θ_B + [4.5ml + 1.5ml(L - x - l)] θ_B
@@ -418,7 +418,7 @@ number,batch,page,verdict,correct_text_from_pdf
 4-195,23,30,ok (automatic),
 4-196,23,30,missed,Xf = 4.0 x 10^-6 K N D d^1.2 vs^1.8 + d    for Xf > 2d
 4-197,23,30,ok (automatic),
-4-198,23,31,ok (automatic),
+4-198,23,31,ok (minor slip),
 4-199,23,31,missed,Xf = 2.04 x 10^-6 d^1.2 vs^1.8 + d    for Xf > 2d
 4-200,23,31,ok (automatic),
 4-201,23,31,ok (automatic),
@@ -434,7 +434,7 @@ number,batch,page,verdict,correct_text_from_pdf
 5-1,27,18,error,ε = f_ds/(E_s t_E)
 5-2,27,20,error,f_ds = f_dy = DIF x SIF x f_y
 5-3,27,20,error,f_ds = f_dy + (f_du - f_dy)/4
-5-4,27,20,ok (automatic),
+5-4,27,20,ok (minor slip),
 5-5,27,34,error,M_pu = f_ds Z
 5-6,27,34,ok (automatic),
 5-7,27,36,error,M_p = f_ds (S + Z)/2
@@ -496,7 +496,7 @@ number,batch,page,verdict,correct_text_from_pdf
 5-63,29,3,missed,f_{d}=1.7(DIF)f_{s}
 5-64,29,7,ok (minor slip),
 5-65,29,7,ok (automatic),
-5-66,29,8,ok (automatic),
+5-66,29,8,error,V_{r}/V_{s}=\left[1-\left(V_{x}/V_{s}\right)^{2}\right]^{1/2}/\left(1+t/d\right)
 6-1,31,18,ok (checked by eye),
 6-2,31,20,ok (automatic),
 6-3,31,21,ok (automatic),
@@ -536,7 +536,7 @@ number,batch,page,verdict,correct_text_from_pdf
 6-34,32,37,ok (automatic),
 6-35,32,37,ok (automatic),
 6-36,32,38,ok (checked by eye),
-6-37,32,38,ok (automatic),
+6-37,32,38,ok (checked by eye),
 6-38a,33,5,ok (minor slip),
 6-38b,33,5,ok (automatic),
 6-39,33,5,ok (automatic),

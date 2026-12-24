@@ -4,7 +4,7 @@ number,batch,page,latex,source,verdict,reason,latex_ok
 2-3,2,42,0\leq A_{f}/V^{2/3}\leq0.022,corrected from PDF,error,OCR error (PDF comparison): /V read as lambda,1
 2-4,2,43,t_{g}=2i_{g}/P_{g},corrected from PDF,missed,OCR missed (equation number not captured): read from the rendered PDF page,1
 2-5,2,44,W_{E_{g}}=\frac{\phi\left[H_{E X P}^{c}-H_{E X P}^{d}\right]+H_{E X P}^{d}}{\phi\left[H_{T N T}^{c}-H_{T N T}^{d}\right]+H_{T N T}^{d}}W_{E X P},OCR,ok (automatic),,1
-2-6,2,49,t_{o f}=2i/P …,OCR,ok (automatic),,1
+2-6,2,49,t_{of}=2i/P,corrected from PDF,ok (minor slip),OCR minor slip (PDF comparison): stray dots at the end,1
 2-7,2,50,t_{of}^{-}=2i^{-}/P^{-},corrected from PDF,missed,OCR missed (equation number not captured): read from the rendered PDF page,1
 2-8,2,50,t_{c}=\frac{4S}{(1+R)C_{r}},OCR,ok (automatic),,1
 2-10,2,51,t_{\mathrm{r f}}=2i_{\mathrm{r}}/P_{\mathrm{r}},OCR,ok (automatic),,1
@@ -14,7 +14,7 @@ number,batch,page,latex,source,verdict,reason,latex_ok
 2-13,2,57,\mathcal{S}^{\prime}=\frac{\sum\delta_{n}h_{n}A_{n}}{A_{f}}\leq\mathcal{S},OCR,ok (automatic),,1
 2-14,2,57,t_{c}^{\prime}=\frac{4S^{\prime}}{(1+R)C_{r}},OCR,ok (automatic),,1
 2-15,2,59,P_{m a x}=K/(L_{w}/L),OCR,ok (automatic),,1
-2-16,2,59,K=\{A+\{B\times(L_{w}/L)^{C}\}\}\times D\times E\times P_{s o}^{1.025},OCR,ok (automatic),,1
+2-16,2,59,K=\left\{A+\left[B\times\left(L_{w}/L\right)^{C}\right]\right\}\times D\times E\times P_{so}^{1.025},corrected from PDF,ok (minor slip),OCR minor slip (PDF comparison): inner square bracket read as curly,1
 2-17,2,59,A=[0.002\ (W/H)^{1.4467}]-0.0213,OCR,ok (checked by eye),,1
 2-18,2,59,B=2.2075-[1.902\ (W/H)^{-0.085}],OCR,ok (checked by eye),,1
 2-19,2,59,C=1.231+[0.0008\ (W/H)^{2.678}],OCR,ok (checked by eye),,1
@@ -45,7 +45,7 @@ number,batch,page,latex,source,verdict,reason,latex_ok
 2-44,7,46,N_{f}=N_{T}(1-C_{L}),OCR,ok (automatic),,1
 2-45,7,47,M_{A}=At_{c}\frac{\left[d_{i}+t_{c}\right]^{3/2}}{d_{i}}\left[1+\frac{W}{2W_{c}}\right]^{1/2},corrected from PDF,missed,OCR missed (equation number not captured): read from the rendered PDF page,1
 2-46,7,48,v_{s}=v_{o}e^{-\left[12k_{v}R_{f}\right]},corrected from PDF,ok (minor slip),OCR minor slip,1
-2-47,7,48,k_{v}=0.5(A W_{f})\rho_{a}C_{D},OCR,ok (automatic),,1
+2-47,7,48,k_{v}=0.5\left(A/W_{f}\right)\rho_{a}C_{D},corrected from PDF,error,OCR error (PDF comparison): division sign lost in A/W_f,1
 2-48,7,49,v_{s}=v_{o}e^{-\left[.004R_{f}/W_{f}^{1/3}\right]},corrected from PDF,missed,OCR missed (equation number not captured): read from the rendered PDF page,1
 2-49,7,50,d_{i}^{\prime}=\left[1.25\left(d_{i}+2t_{c}\right)^{2}+d_{i}^{2}\right]^{1/2},corrected from PDF,error,OCR error,1
 2-50,7,50,t_{c}^{\prime}=0.75\left(d_{i}+2t_{c}\right)-0.5d_{i}^{\prime},corrected from PDF,error,OCR error (PDF comparison): primes lost on t'_c and d'_i,1
@@ -98,9 +98,9 @@ number,batch,page,latex,source,verdict,reason,latex_ok
 3-3,11,34,\Sigma M_{N}+\Sigma M_{p}=Rc=r_{u}Ac,corrected from PDF,error,OCR error (PDF comparison): M_p read as M_o,1
 3-10,11,35,M_{H N}=(2/3)M_{H N}(y/2)+M_{H N}(H-y/2)=M_{H N}(H-y/6),OCR,ok (automatic),,1
 3-11,11,35,M_{H P}=(2/3)M_{H P}(y/2)+M_{H P}(H-y/2)=M_{H P}(H-y/6),OCR,ok (automatic),,1
-3-12,11,35,C_{I I}=(1/3)(L/2)/2(H-y)+H//(H+H-y)=(L(3H-2y)//6(2H-y),OCR,ok (automatic),,1
+3-12,11,35,C_{II}=\left(1/3\right)\left(L/2\right)\left[2\left(H-y\right)+H\right]/\left(H+H-y\right)=\left[L\left(3H-2y\right)\right]/6\left(2H-y\right),corrected from PDF,error,OCR error (PDF comparison): square brackets read as /,1
 3-13,11,35,R_{I I}=(M_{H N}+M_{H P})/C_{I I}=[(6H-y)(2H-y)(M_{H N}+M_{H P})]/L(3H-2y),OCR,ok (automatic),,1
-3-14,11,35,A_{I I}=1/2)(L/2)(H+H-y)=[L(2H-y)]/4,OCR,ok (automatic),,1
+3-14,11,35,A_{I I}=1/2)(L/2)(H+H-y)=[L(2H-y)]/4,OCR,ok (checked by eye),,1
 3-15,11,35,r_{u}(S e c t o r\;I I)=R_{I I}/A_{I I}=[4(M_{H N}+M_{H P})(6H-y)]/L^{2}(3H-2y),OCR,ok (automatic),,1
 3-4,11,35,M_{V N}=(2/3)M_{V N}(L/4+L/4)+M_{V N}(L/2)=(5/6)M_{V N}L,OCR,ok (automatic),,1
 3-5,11,35,M_{V P}=(2/3)M_{V P}(L/4+L/4)+M_{V P}(L/2)=(5/6)M_{V P}L,OCR,ok (automatic),,1
@@ -142,13 +142,13 @@ number,batch,page,latex,source,verdict,reason,latex_ok
 3-44,13,4,\phi(x)=(16/5L^{4})(L^{3}x-2L x^{3}+x^{4}),OCR,ok (checked by eye),,1
 3-44b,13,4,\phi\left(x\right)=2x/L\quad x<L/2,corrected from PDF,error,OCR error (PDF comparison): condition x < L/2 lost,1
 3-45a,13,4,W D=F_{\mathrm{e}}\delta_{\mathrm{m a x}}=\sum_{r=1}^{i}F_{r}\delta_{r},OCR,ok (automatic),,1
-3-45b,13,4,"\pmb{F}_{E}=\sum_{r=1}^{i}\pmb{F}_{r}\phi_{r},",OCR,ok (automatic),,1
+3-45b,13,4,F_{E}=\sum_{r=1}^{i}F_{r}\phi_{r},corrected from PDF,ok (minor slip),OCR minor slip (PDF comparison): stray comma at the end,1
 3-46,13,4,\phi_{r}=\sum_{r=1}^{i}\delta_{r}/\delta_{\mathrm{m a x}},OCR,ok (automatic),,1
 3-47,13,5,K_{M}=M_{E}/M,corrected from PDF,error,OCR error (PDF comparison): M_E read as M_F,1
 3-48a,13,5,K_{E}=\tfrac{1}{2}M_{E}\left(\omega\delta_{max}\right)^{2}=\tfrac{1}{2}\int_{0}^{L}m(x)\left[\omega\delta(x)\right]^{2}dx,corrected from PDF,error,OCR error,1
 3-48b,13,5,M_{E}=\int\limits_{0}^{L}m(x)\phi^{2}(x)d x,OCR,ok (automatic),,1
 3-49a,13,6,K_{E}=\tfrac{1}{2}M_{E}\left(\omega\delta_{max}\right)^{2}=\tfrac{1}{2}\sum_{r=1}^{i}M_{r}\left(\omega\delta_{r}\right)^{2},corrected from PDF,error,OCR error,1
-3-49b,13,6,"{\cal M}_{E}=\sum_{r=1}^{i}{\cal M}_{r}{\phi_{r}}^{2},",OCR,ok (automatic),,1
+3-49b,13,6,M_{E}=\sum_{r=1}^{i}M_{r}\phi_{r}^{2},corrected from PDF,ok (minor slip),OCR minor slip (PDF comparison): stray comma at the end,1
 3-50,13,6,K_{R}=R_{E}/R,corrected from PDF,error,OCR error (PDF comparison): R_E read as R_F,1
 3-51,13,6,F-R=M a,OCR,ok (automatic),,1
 3-52a,13,7,K_{L}F-K_{L}R=K_{M}Ma,OCR,ok (automatic),,1
@@ -184,7 +184,7 @@ number,batch,page,latex,source,verdict,reason,latex_ok
 3-76b,13,19,F_{2}-R_{2}=M_{2}a_{2},corrected from PDF,ok (minor slip),OCR minor slip; OCR line was paired wrongly: was blank,1
 3-77a,13,19,a_{1}=F_{1}/M_{1}+R_{2}/M_{1}-R_{1}/M_{1},corrected from PDF,ok (checked by eye),OCR line was paired wrongly (OCR itself correct): was blank,1
 3-77b,13,19,a_{2}=F_{2}/M_{2}-R_{2}/M_{2},corrected from PDF,ok (checked by eye),OCR line was paired wrongly (OCR itself correct): was blank,1
-3-78,13,20,C_{c r}=2k M,OCR,ok (automatic),,1
+3-78,13,20,C_{c r}=2k M,OCR,ok (checked by eye),,1
 3-79a,13,21,D L F=X_{m}/X_{s},OCR,ok (automatic),,1
 3-79b,13,21,D L F=r/p,OCR,ok (automatic),,1
 3-80,13,25,\frac{X_{m}}{X_{E}}=\frac{1}{2}+\frac{\pi^{2}}{2}\left[\frac{P}{r_{u}}\frac{T}{T_{n}}F\right]^{2},OCR,ok (automatic),,1
@@ -284,8 +284,8 @@ number,batch,page,latex,source,verdict,reason,latex_ok
 4-75,20,48,E=\Sigma m\Theta l,corrected from PDF,error,OCR error (PDF comparison): l (length) read as I,1
 4-76,20,48,E=\Sigma m_{x}\Theta_{x}l_{y}+\Sigma m_{y}\Theta_{y}l_{x},corrected from PDF,error,OCR error,1
 4-77,20,48,\Sigma r_{u}A\Delta=\Sigma m_{x}\Theta_{x}l_{y}+\Sigma m_{y}\Theta_{y}l_{x},corrected from PDF,error,OCR error,1
-4-78,20,48,W_{I}=W_{III}=r_{u}x(L-x)(\varDelta2)+r_{u}x(x/2)(\varDelta3),OCR,ok (automatic),,1
-4-79,20,48,W_{II}=W_{IV}=r_{u}c(L-x-c)(\varDelta2)+r_{u}(L-x-c)((L-x-c)/2)(2\varDelta3),OCR,ok (automatic),,1
+4-78,20,48,W_{I}=W_{III}=r_{u}x\left(L-x\right)\left(\Delta/2\right)+r_{u}x\left(x/2\right)\left(\Delta/3\right),corrected from PDF,error,OCR error (PDF comparison): division signs lost in Delta/2 and Delta/3,1
+4-79,20,48,W_{II}=W_{IV}=r_{u}c\left(L-x-c\right)\left(\Delta/2\right)+r_{u}\left(L-x-c\right)\left[\left(L-x-c\right)/2\right]\left(2\Delta/3\right),corrected from PDF,error,OCR error (PDF comparison): division signs lost in Delta/2 and 2 Delta/3,1
 4-80,20,48,\Sigma W=2\left(r_{u}\Delta/6\right)\left(32l^{2}-4lx+cx-4cl-c^{2}\right),corrected from PDF,error,OCR error (PDF comparison): /6 read as V6,1
 4-81,20,49,E_{I}=E_{III}=\left[\frac{2}{3}m\frac{x}{2}+m\left(L-\frac{x}{2}\right)\right]\Theta_{A}+\left[\frac{2}{3}\left(2m\right)\frac{x}{2}+2m\left(3l-\frac{x}{2}\right)+3ml\right]\Theta_{A},corrected from PDF,error,OCR error,1
 4-82,20,49,E_{II}=E_{IV}=\left[3ml+2m\left(L-x-l\right)\right]\Theta_{B}+\left[4.5ml+1.5ml\left(L-x-l\right)\right]\Theta_{B},corrected from PDF,error,OCR error,1
@@ -418,7 +418,7 @@ number,batch,page,latex,source,verdict,reason,latex_ok
 4-195,23,30,X_{f}=4.0\times10^{-3}(KND)^{0.5}d^{1.1}v_s^{0.9}\quad for X_f<=2d,OCR,ok (automatic),,1
 4-196,23,30,"X_{f}=4.0\times10^{-6}KND\,d^{1.2}v_{s}^{1.8}+d\quad\text{for }X_{f}>2d",corrected from PDF,missed,OCR missed,1
 4-197,23,30,K=12.91/(f_{c}^{\prime})^{1/2},OCR,ok (automatic),,1
-4-198,23,31,"X_{f}=2.86\times10^{-3}d^{1.1}v_{s}^{0.9}\quad{f o r}\quad X_{f}\leq2d,",OCR,ok (automatic),,1
+4-198,23,31,X_{f}=2.86\times10^{-3}d^{1.1}v_{s}^{0.9}\quad\text{for }X_{f}\leq2d,corrected from PDF,ok (minor slip),OCR minor slip (PDF comparison): stray comma at the end,1
 4-199,23,31,X_{f}=2.04\times10^{-6}d^{1.2}v_{s}^{1.8}+d\quad\text{for }X_{f}>2d,corrected from PDF,missed,OCR missed,1
 4-200,23,31,X_{f}=1.92\times10^{-3}W_{f}^{0.37}v_{s}^{0.9}\quad for X_{f}\leq2d,OCR,ok (automatic),,1
 4-201,23,31,X_{f}=1.32\times10^{-6}W_{f}^{0.4}v_{s}^{1.8}+0.695W_{f}^{0.33}\quad for X_{f}>2d,OCR,ok (automatic),,1
@@ -434,7 +434,7 @@ number,batch,page,latex,source,verdict,reason,latex_ok
 5-1,27,18,\dot{\varepsilon}=f_{ds}/E_{s}t_{E},corrected from PDF,error,OCR error,1
 5-2,27,20,f_{ds}=f_{dy}=DIF\times SIF\times f_{y},corrected from PDF,error,OCR error,1
 5-3,27,20,f_{ds}=f_{dy}+\left(f_{du}-f_{dy}\right)/4,corrected from PDF,error,OCR error,1
-5-4,27,20,f_{d v}=0.55f_{d s}……,OCR,ok (automatic),,1
+5-4,27,20,f_{dv}=0.55f_{ds},corrected from PDF,ok (minor slip),OCR minor slip (PDF comparison): stray dots at the end,1
 5-5,27,34,M_{pu}=f_{ds}Z,corrected from PDF,error,OCR error,1
 5-6,27,34,Z=A_{c}m_{1}+A_{t}m_{2},OCR,ok (automatic),,1
 5-7,27,36,M_{p}=f_{ds}\left(S+Z\right)/2,corrected from PDF,error,OCR error,1
@@ -496,7 +496,7 @@ number,batch,page,latex,source,verdict,reason,latex_ok
 5-63,29,3,f_{d}=1.7(DIF)f_{s},corrected from PDF,missed,OCR missed (equation number not captured): read from the rendered PDF page,1
 5-64,29,7,x=0.30W_{f}^{0.33}V_{s}^{1.22},corrected from PDF,ok (minor slip),OCR minor slip (PDF comparison): x read as chi,1
 5-65,29,7,x=0.21~W_{f}^{0.33}~V_{s}^{1.22},OCR,ok (automatic),,1
-5-66,29,8,V_{r}\Lambda V_{s}=[1-(V_{x}\Lambda V_{s})^{2}]^{1/2}/(1+t/d),OCR,ok (automatic),,1
+5-66,29,8,V_{r}/V_{s}=\left[1-\left(V_{x}/V_{s}\right)^{2}\right]^{1/2}/\left(1+t/d\right),corrected from PDF,error,OCR error (PDF comparison): division signs read as Lambda,1
 6-1,31,18,w=\left(A_{fs}\rho_m+(1-A_{fs})\frac{V}{100}\rho_g\right)T,OCR,ok (checked by eye),,1
 6-2,31,20,E_{m}=K_{m}f_{m}^{\prime},OCR,ok (automatic),,1
 6-3,31,21,V_{m}=2\sqrt{f^{'}{}_{m}}A_{n},OCR,ok (automatic),,1
@@ -536,7 +536,7 @@ number,batch,page,latex,source,verdict,reason,latex_ok
 6-34,32,37,K E=\frac{I_{m}\omega^{2}}{2}=\frac{T_{i}^{2}}{2I_{m}},OCR,ok (automatic),,1
 6-35,32,37,U_{s}=\frac{\pi L_{s}}{4G}(r_{s}\tau_{s})^{2},OCR,ok (automatic),,1
 6-36,32,38,\tau_{s}=\frac{T_{i}}{r_{s}}\left[\frac{2G}{\pi I_{m}L_{s}}\right]^{1/2},OCR,ok (checked by eye),,1
-6-37,32,38,s<0.55f_{d y},OCR,ok (automatic),,1
+6-37,32,38,s<0.55f_{d y},OCR,ok (checked by eye),,1
 6-38a,33,5,r_{eff}=r_{u}=C_{r}\left(t/b\right)^{2}\ \text{psi},corrected from PDF,ok (minor slip),OCR minor slip (PDF comparison): unit psi read as rho s i,1
 6-38b,33,5,X_{u}=C_{D}(b^{2}/t),OCR,ok (automatic),,1
 6-39,33,5,T_{N}=C_{T}(b^{2}/t),OCR,ok (automatic),,1
