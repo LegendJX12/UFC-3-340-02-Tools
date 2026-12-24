@@ -114,7 +114,7 @@ number,batch,page,latex,source,verdict,reason,latex_ok
 3-17c,11,36,\left(L/H\right)\left[\left(M_{VN}+M_{VN}\right)/\left(M_{HN}+M_{HP}\right)\right]^{1/2}=\left(y/H\right)\left[4\left(6-y/H\right)/\left(5\left(3-2y/H\right)\right)\right]^{1/2},corrected from PDF,error,OCR error,1
 3-18,11,37,\Sigma M_{N}+\Sigma M_{n}=r_{u}A c+M_{c},OCR,ok (automatic),,1
 3-19,11,38,X_{m}=(H\tan\Theta_{v})/2,OCR,ok (automatic),,1
-3-20,11,38,X_{m}=(H\tan\Theta_{v})/2,OCR,ok (automatic),,1
+3-20,11,38,X_{1}=\left(H\tan\Theta_{max}\right)/2,corrected from PDF,ok (checked by eye),OCR line was paired wrongly (OCR itself correct): held 3-19,1
 3-21,11,39,\beta=\tan^{-1}(X_1/x)=\tan^{-1}(H\tan\Theta_{\max}/2x),OCR,ok (checked by eye),,1
 3-22,11,39,\Theta_{H}=\lambda+\beta,corrected from PDF,error,OCR error,1
 3-23,11,39,X_{m}=x\tan\Theta_{H}+[(L/2)-x)]\tan(\Theta_{H}-\beta),OCR,ok (automatic),,1
@@ -124,8 +124,8 @@ number,batch,page,latex,source,verdict,reason,latex_ok
 3-27,11,40,K=r/X,OCR,ok (automatic),,1
 3-28,11,41,K_{e}=r_{e}/X_{e},OCR,ok (automatic),,1
 3-29,11,41,K_{e p}=(r_{u}-r_{e})/(X_{p}-X_{e}),OCR,ok (automatic),,1
-3-30,11,41,K_{e p}=(r_{u}-r_{e})/(X_{p}-X_{e}),OCR,ok (automatic),,1
-3-31,11,41,K_{e p}=(r_{e p}-r_{e})/(X_{e p}-X_{e}),OCR,ok (automatic),,1
+3-30,11,41,K_{ep}=\left(r_{ep}-r_{e}\right)/\left(X_{ep}-X_{e}\right),corrected from PDF,ok (checked by eye),OCR line was paired wrongly (OCR itself correct): held 3-29,1
+3-31,11,41,K_{ep}^{\prime}=\left(r_{u}-r_{ep}\right)/\left(X_{p}-X_{ep}\right),corrected from PDF,ok (checked by eye),OCR line was paired wrongly (OCR itself correct): held 3-30,1
 3-32,11,41,X D=\gamma r H^{4},OCR,ok (checked by eye),,1
 3-33,11,41,D=EI/\left(1-\nu^{2}\right),corrected from PDF,error,OCR error,1
 3-34,11,42,X_{E} =X_{e}+X_{p}(1-r_{e}/r_{u}),OCR,ok (automatic),,1
@@ -174,16 +174,16 @@ number,batch,page,latex,source,verdict,reason,latex_ok
 3-68,13,16,"a_{t}=\frac{1}{m+\frac{c\Delta t}{2}}\left[F-R-c\left[v_{t-1}+\Delta t\,a_{t-1}/2\right]\right]",corrected from PDF,error,OCR error,1
 3-69,13,17,I(t_{n})=\boldsymbol{a}_{n}(\Delta t),OCR,ok (automatic),,1
 3-70,13,17,v_{n}^{+}=v_{n}^{-}+\bar{a}_{n}(\Delta t),OCR,ok (automatic),,1
-3-71a,13,17,v_{n}^{+}=v_{n}^{-}+\bar{a}_{n}(\Delta t),OCR,ok (automatic),,1
-3-71b,13,17,v_{n}^{+}=v_{n}^{-}+\bar{a}_{n}(\Delta t),OCR,ok (automatic),,1
+3-71a,13,17,x_{n}-x_{n-1}=v_{n}^{-}\left(\Delta t\right),corrected from PDF,ok (checked by eye),OCR line was paired wrongly (OCR itself correct): held 3-70,1
+3-71b,13,17,x_{n+1}-x_{n}=v_{n}^{+}\left(\Delta t\right),corrected from PDF,ok (checked by eye),OCR line was paired wrongly (OCR itself correct): held 3-70,1
 3-72,13,17,x_{n+1}=2x_{n}-x_{n-1}+a_{n}(\Delta t)^{2},OCR,ok (checked by eye),,1
 3-73,13,18,x_{1}=(1/6)(2a_{0}+a_{1})(\Delta t)^{2},OCR,ok (checked by eye),,1
 3-74,13,18,x_{1}=(1/2)a_{0}(\Delta t)^{2},OCR,ok (checked by eye),,1
 3-75,13,18,a_{3}=\left(1/2\right)\left[a_{3}+a_{3}^{\prime\prime}+\left(a_{3}^{\prime}-a_{3}^{\prime\prime}\right)\left(\Delta t^{\prime}/\Delta t\right)^{2}\right],corrected from PDF,error,OCR error,1
-3-76a,13,19,,OCR,ok (automatic),,1
-3-76b,13,19,,OCR,ok (automatic),,1
-3-77a,13,19,,OCR,ok (automatic),,1
-3-77b,13,19,,OCR,ok (automatic),,1
+3-76a,13,19,F_{1}+R_{2}-R_{1}=M_{1}a_{1},corrected from PDF,ok (minor slip),OCR minor slip; OCR line was paired wrongly: was blank,1
+3-76b,13,19,F_{2}-R_{2}=M_{2}a_{2},corrected from PDF,ok (minor slip),OCR minor slip; OCR line was paired wrongly: was blank,1
+3-77a,13,19,a_{1}=F_{1}/M_{1}+R_{2}/M_{1}-R_{1}/M_{1},corrected from PDF,ok (checked by eye),OCR line was paired wrongly (OCR itself correct): was blank,1
+3-77b,13,19,a_{2}=F_{2}/M_{2}-R_{2}/M_{2},corrected from PDF,ok (checked by eye),OCR line was paired wrongly (OCR itself correct): was blank,1
 3-78,13,20,C_{c r}=2k M,OCR,ok (automatic),,1
 3-79a,13,21,D L F=X_{m}/X_{s},OCR,ok (automatic),,1
 3-79b,13,21,D L F=r/p,OCR,ok (automatic),,1
@@ -228,7 +228,7 @@ number,batch,page,latex,source,verdict,reason,latex_ok
 4-18,20,4,"p-p'\geq 0.85K_{1}(f'_{dc}d'/f_{ds}d)\left[87,000/(87,000-f_{ds})\right]",corrected from PDF,missed,OCR missed (equation number not captured): read from the rendered PDF page,1
 4-19,20,4,M_{u}=A_{s}f_{ds}d_{c}/b,corrected from PDF,missed,OCR missed (equation number not captured): read from the rendered PDF page,1
 4-20,20,4,p_{s}=p_{c}^{\prime}=A/(b d),OCR,ok (automatic),,1
-4-21,20,5,v_{u}=V_{u}/b d_{c},OCR,ok (automatic),,1
+4-21,20,5,v_{u}=V_{u}/bd,corrected from PDF,ok (minor slip),OCR minor slip; OCR line was paired wrongly: held 4-22,1
 4-22,20,5,v_{u}=V_{u}/b d_{c},OCR,ok (automatic),,1
 4-23a,20,6,v_{c}=2\left(f_{d c}^{\prime}\right)^{1/2},OCR,ok (automatic),,1
 4-23b,20,6,v_{c}=\left[1.9\left(f_{d c}^{\prime}\right)^{1/2}+2500p\right]<=3.5\left(f_{d c}^{\prime}\right)^{1/2},OCR,ok (automatic),,1
@@ -259,7 +259,7 @@ number,batch,page,latex,source,verdict,reason,latex_ok
 4-50,20,42,\alpha_{e c H}=\frac{T_{w}^{3}H}{T_{s}^{3}H_{w}},OCR,ok (automatic),,1
 4-51,20,42,\alpha_{e c L}=\frac{T_{w}^{3}L}{T_{s}^{3}H_{w}},OCR,ok (automatic),,1
 4-52,20,43,m_{1}^{-}=0.65\alpha_{e c H}^{\prime}M_{O H}/L,OCR,ok (automatic),,1
-4-53,20,43,m_{2}^{+}=0.40\left(0.63-0.28\alpha_{ecH}\right)M_{OH}/\left(L-H/2\right),OCR,ok (automatic),,1
+4-53,20,43,m_{2}^{+}=0.40\left(0.63-0.28\alpha_{ecH}^{\prime}\right)M_{OH}/\left(L-H/2\right),corrected from PDF,error,OCR error (PDF comparison): prime lost on alpha'_ecH,1
 4-54,20,43,m_{3}=0.25(0.75-0.10\alpha_{ecH}^{\prime})M_{OH}/(L-H/2),OCR,ok (automatic),,1
 4-55,20,43,m_{4}=0.25(0.65)M_{OH}/(L-H/2),OCR,ok (automatic),,1
 4-56,20,43,m_{5}^{+}=0.40(0.35)M_{O H}/(L-H/2),OCR,ok (automatic),,1
@@ -333,12 +333,12 @@ number,batch,page,latex,source,verdict,reason,latex_ok
 4-122,21,25,V_{s V}=C_{s V}\frac{p_{v}d_{c}^{2}f_{d s}}{H},OCR,ok (automatic),,1
 4-123,22,10,\left(\left[\frac{\left(T_{c}+d_{c}\right)}{2}+\left(\frac{w_{s}}{w_{c}}\right)\left(\frac{T_{s}}{2}\right)\right]/d_{c}\right)^{1/2},OCR,ok (automatic),,1
 4-124,22,10,\left(\left[T_{c}+\frac{w_{s}}{w_{c}}\left(\frac{T_{s}}{2}\right)\right]/T_{c}\right)^{1/2},OCR,ok (automatic),,1
-4-125,22,10,\overline{T_{s}}=\frac{T_{s}}{12W^{1/3}},OCR,ok (automatic),,1
+4-125,22,10,\overline{T}_{c}=\frac{T_{c}}{12W^{1/3}},corrected from PDF,ok (checked by eye),OCR line was paired wrongly (OCR itself correct): held 4-126,1
 4-126,22,10,\overline{T_{s}}=\frac{T_{s}}{12W^{1/3}},OCR,ok (checked by eye),,1
 4-127,22,10,\overline{\bar{i}_{ba}}=\frac{\bar{i}_{ba}}{W^{1/3}},OCR,ok (checked by eye),,1
 4-128,22,10,\bar{\bar{i}_{a}}=\frac{\bar{i}_{a}}{W^{1/3}},OCR,ok (checked by eye),,1
 4-129,22,17,M_{u}=A_{s}f_{d s}(d-a/2),OCR,ok (automatic),,1
-4-130,22,17,a=\frac{A_{s}f_{ds}}{0.85bf_{dc}},OCR,ok (automatic),,1
+4-130,22,17,a=\frac{A_{s}f_{ds}}{0.85bf_{dc}^{\prime}},corrected from PDF,error,OCR error (PDF comparison): prime lost on f'dc,1
 4-131,22,17,p=\frac{A_{s}}{b d},OCR,ok (automatic),,1
 4-132,22,17,"p_{b}=\left[\frac{0.85K_{1}f_{dc}^{\prime}}{f_{ds}}\right]\left[\frac{87{,}000}{87{,}000+f_{ds}}\right]",corrected from PDF,error,OCR error,1
 4-133,22,18,M_{u}=(A_{s}-A_{s}^{\prime})f_{d s}(d-a/2)+A_{s}^{\prime}f_{d s}(d-d^{\prime}),OCR,ok (automatic),,1
@@ -362,7 +362,7 @@ number,batch,page,latex,source,verdict,reason,latex_ok
 4-148,22,25,A_{(t)V}=\frac{\left(\boldsymbol{v}_{(t u)V}-\boldsymbol{v}_{t c}\right)b^{2}h s}{3\phi\alpha_{t}b_{t}h_{t}f_{d v}},OCR,ok (automatic),,1
 4-149,22,25,A_{(t)H}=\frac{\left(v_{(tu)H}-v_{tc}\right)bh^{2}s}{3\phi\alpha_{t}b_{t}h_{t}f_{dy}},corrected from PDF,error,OCR error (name/prime check): f_dy read as f_dv,1
 4-150a,22,25,\alpha_{t}=0.66+0.33(h_{t}/b_{t})\leq1.50\mathrm{f o r}h_{t}\geq b_{t},OCR,ok (automatic),,1
-4-150b,22,25,\alpha_{t}=0.66+0.33(h_{t}/b_{t})\leq1.50\mathrm{f o r}h_{t}\geq b_{t},OCR,ok (automatic),,1
+4-150b,22,25,\alpha_{t}=0.66+0.33\left(b_{t}/h_{t}\right)\leq1.50\ \text{for}\ h_{t}\geq b_{t},corrected from PDF,missed,OCR missed (only 4-150a was read): held 4-150a; read from the rendered PDF page,1
 4-151a,22,26,A_{l}=2A_{t}\left[\frac{b_{t}+h_{t}}{s}\right],OCR,ok (automatic),,1
 4-151b,22,26,A_{l}=\left[\frac{400bs}{f_{dy}}\frac{v_{tu}}{v_{tu}+v_{u}}-2A_{t}\right]\left[\frac{b_{t}+h_{t}}{s}\right],corrected from PDF,error,OCR error,1
 4-152,22,30,r_{t}=\pmb{X}\left[\frac{8T}{L^{2}}\right],OCR,ok (automatic),,1
@@ -514,7 +514,7 @@ number,batch,page,latex,source,verdict,reason,latex_ok
 6-14,32,3,M_{u}=A_{ps}f_{ps}\left(d_{p}-a/2\right)+A_{s}f_{dy}\left(d-a/2\right),corrected from PDF,error,OCR error,1
 6-15,32,3,\bar{a}=\frac{\left(A_{ps}f_{ps}+A_{s}f_{dy}\right)}{0.85f_{dc}^{'}b},OCR,ok (automatic),,1
 6-16,32,4,f_{ps}=f_{pu}\left\{1-\frac{\gamma_{p}}{\beta_{1}}\left[p_{p}\frac{f_{pu}}{f_{dc}^{\prime}}+\frac{df_{dy}}{d_{p}f_{dc}^{\prime}}\left(p-p^{\prime}\right)\right]\right\},corrected from PDF,error,OCR error (name/prime check): p read as rho,1
-6-17,32,4,p=A_{s}/bd,OCR,ok (automatic),,1
+6-17,32,4,p_{p}=A_{ps}/bd_{p},corrected from PDF,error,OCR error (PDF comparison): d_p read as d_ps; line was also paired wrongly: held 6-18,1
 6-18,32,4,p=A_{s}/bd,OCR,ok (automatic),,1
 6-19,32,4,p^{\prime}=A_{s}^{\prime}/bd,corrected from PDF,error,OCR error (name/prime check): primes lost,1
 6-20,32,5,p_{p}\frac{f_{pu}}{f_{dc}^{\prime}}+\frac{df_{dy}}{d_{p}f_{dc}^{\prime}}\left(p-p^{\prime}\right)\geq0.17,corrected from PDF,error,OCR error,1

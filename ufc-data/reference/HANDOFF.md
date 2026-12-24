@@ -69,8 +69,8 @@ Earlier builds read the `.grf` files wrongly: all curves of a file were merged i
 
 ## 3. Equations (table `equations`, file `equations.csv`)
 **Use table `equations` for any equation.** It has one LaTeX form per numbered equation (559):
-- **206 corrected from the PDF** (`source` = 'corrected from PDF'), written from the rendered PDF page and listed in `equation_corrections.csv` with a `reason`: 112 OCR errors, 61 equations the OCR missed (4-45b, 4-196, 4-199, and 58 whose numbers the OCR never captured, see below), 26 minor OCR slips, OCR lines paired with the wrong equation number, and 2-24 / 2-25 stored as printed (operator still to confirm). 34 of these (reason contains 'name/prime check') were found by the letter and prime check of section 3a.
-- **353 from OCR** (`source` = 'OCR'), where the checks below found no problem; layout leftovers (`&`, `\begin{aligned}`, stray characters) removed.
+- **223 corrected from the PDF** (`source` = 'corrected from PDF'), written from the rendered PDF page and listed in `equation_corrections.csv` with a `reason`: 116 OCR errors, 62 equations the OCR missed (4-45b, 4-150b, 4-196, 4-199, and 58 whose numbers the OCR never captured, see below), 29 minor OCR slips, OCR lines paired with the wrong equation number, and 2-24 / 2-25 stored as printed (operator still to confirm). 34 of these (reason contains 'name/prime check') were found by the letter and prime check of section 3a.
+- **336 from OCR** (`source` = 'OCR'), where the checks below found no problem; layout leftovers (`&`, `\begin{aligned}`, stray characters) removed.
 - All 559 parse in KaTeX (`latex_ok` = 1). The original OCR text is kept in column `ocr_latex`; table `blocks` is unchanged.
 - Each correction was checked against the PDF text layer: numbers and variable names agree, except where the text layer itself splits or drops them (exponents on other lines, "87 ,000", "R eff").
 
@@ -82,11 +82,11 @@ How equations were checked (`equation_status.csv`): the PDF text layer (table `p
 
 | Verdict | Count | Meaning |
 |---|---|---|
-| ok (automatic) | 312 | Numbers and variable names agree with the PDF text |
-| ok (checked by eye) | 46 | Flagged, but correct on the rendered page (text-layer artefacts) |
-| ok (minor slip) | 26 | Small slip; now corrected in `equations` |
-| **error** | **112** | OCR was wrong; now corrected in `equations` |
-| **missed** | **61** | OCR had no formula or no number (4-45b, 4-196, 4-199 and the 58 above); now in `equations` |
+| ok (automatic) | 294 | Numbers and variable names agree with the PDF text |
+| ok (checked by eye) | 56 | Flagged, but correct on the rendered page (text-layer artefacts) |
+| ok (minor slip) | 29 | Small slip; now corrected in `equations` |
+| **error** | **116** | OCR was wrong; now corrected in `equations` |
+| **missed** | **62** | OCR had no formula or no number (4-45b, 4-150b, 4-196, 4-199 and the 58 above); now in `equations` |
 | check operator | 2 | 2-24, 2-25: OCR divides, PDF prints multiplication; `equations` follows the PDF |
 
 Most common OCR faults (see `equation_review.csv` for each equation):
@@ -96,7 +96,7 @@ Most common OCR faults (see `equation_review.csv` for each equation):
 - **Thousands comma read as decimal point** (87,000 as 87.000; fixed in tables `equations` and `formulas`) and **lost minus signs** in powers of ten.
 - **Brackets and fraction bars** misplaced (4-28, 4-166, 4-192, 6-31).
 
-**Limits:** the 312 "ok (automatic)" equations (taken from OCR in `equations`) were not each read by eye; the automatic checks cannot see Greek letters or primes, which are images or tiny marks in the PDF. A lost prime in an equation whose numbers and other names match would pass. For any equation used in a calculation, read it from the rendered PDF page.
+**Limits:** the 294 "ok (automatic)" equations (taken from OCR in `equations`) were not each read by eye; the automatic checks cannot see Greek letters or primes, which are images or tiny marks in the PDF. A lost prime in an equation whose numbers and other names match would pass. For any equation used in a calculation, read it from the rendered PDF page.
 
 **Thousands commas in OCR formulas (worked examples included): fixed.** The OCR read 207 thousands commas as decimal points (87,000 as 87.000; 4,409,934 as 4.409.934), on 82 pages. Table `formulas` holds every OCR formula block (1,876) with these fixed (column `latex`; original in `ocr_latex`); `formula_fixes.csv` lists each fix with the PDF line that shows the comma form. A number is changed only where the PDF page prints the comma form and not the dotted one; 0 remain. 164 fixes were confirmed by neighbouring numbers on the same PDF line, 39 by reading them (values printed alone, such as "fy 66,000", "FE 153,600 lb"), and 4 have no other number nearby and rest on the page rule alone. `formula_issues.csv` keeps the list as found in the raw OCR. Letters and primes: see section 3a.
 

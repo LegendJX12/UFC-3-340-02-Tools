@@ -114,7 +114,7 @@ number,batch,page,verdict,correct_text_from_pdf
 3-17c,11,36,error,(L/H)[(M_VN + M_VN)/(M_HN + M_HP)]^1/2 = (y/H)[(4(6 - y/H)/(5(3 - 2y/H))]^1/2
 3-18,11,37,ok (automatic),
 3-19,11,38,ok (automatic),
-3-20,11,38,ok (automatic),
+3-20,11,38,ok (checked by eye),
 3-21,11,39,ok (checked by eye),
 3-22,11,39,error,Θ_H = λ + β
 3-23,11,39,ok (automatic),
@@ -124,8 +124,8 @@ number,batch,page,verdict,correct_text_from_pdf
 3-27,11,40,ok (automatic),
 3-28,11,41,ok (automatic),
 3-29,11,41,ok (automatic),
-3-30,11,41,ok (automatic),
-3-31,11,41,ok (automatic),
+3-30,11,41,ok (checked by eye),
+3-31,11,41,ok (checked by eye),
 3-32,11,41,ok (checked by eye),
 3-33,11,41,error,D = EI/(1 - ν^2)
 3-34,11,42,ok (automatic),
@@ -174,16 +174,16 @@ number,batch,page,verdict,correct_text_from_pdf
 3-68,13,16,error,a_t = 1/(m + (cΔt)/2) [F - R - c[v_{t-1} + Δt a_{t-1}/2]]
 3-69,13,17,ok (automatic),
 3-70,13,17,ok (automatic),
-3-71a,13,17,ok (automatic),
-3-71b,13,17,ok (automatic),
+3-71a,13,17,ok (checked by eye),
+3-71b,13,17,ok (checked by eye),
 3-72,13,17,ok (checked by eye),
 3-73,13,18,ok (checked by eye),
 3-74,13,18,ok (checked by eye),
 3-75,13,18,error,"a_3 = (1/2)[a_3 + a_3"" + (a_3' - a_3"")(Δt'/Δt)^2]"
-3-76a,13,19,ok (automatic),
-3-76b,13,19,ok (automatic),
-3-77a,13,19,ok (automatic),
-3-77b,13,19,ok (automatic),
+3-76a,13,19,ok (minor slip),
+3-76b,13,19,ok (minor slip),
+3-77a,13,19,ok (checked by eye),
+3-77b,13,19,ok (checked by eye),
 3-78,13,20,ok (automatic),
 3-79a,13,21,ok (automatic),
 3-79b,13,21,ok (automatic),
@@ -228,7 +228,7 @@ number,batch,page,verdict,correct_text_from_pdf
 4-18,20,4,missed,"p-p'\geq 0.85K_{1}(f'_{dc}d'/f_{ds}d)\left[87,000/(87,000-f_{ds})\right]"
 4-19,20,4,missed,M_{u}=A_{s}f_{ds}d_{c}/b
 4-20,20,4,ok (automatic),
-4-21,20,5,ok (automatic),
+4-21,20,5,ok (minor slip),
 4-22,20,5,ok (automatic),
 4-23a,20,6,ok (automatic),
 4-23b,20,6,ok (automatic),
@@ -259,7 +259,7 @@ number,batch,page,verdict,correct_text_from_pdf
 4-50,20,42,ok (automatic),
 4-51,20,42,ok (automatic),
 4-52,20,43,ok (automatic),
-4-53,20,43,ok (automatic),
+4-53,20,43,error,m_{2}^{+}=0.40\left(0.63-0.28\alpha_{ecH}^{\prime}\right)M_{OH}/\left(L-H/2\right)
 4-54,20,43,ok (automatic),
 4-55,20,43,ok (automatic),
 4-56,20,43,ok (automatic),
@@ -333,12 +333,12 @@ number,batch,page,verdict,correct_text_from_pdf
 4-122,21,25,ok (automatic),
 4-123,22,10,ok (automatic),
 4-124,22,10,ok (automatic),
-4-125,22,10,ok (automatic),
+4-125,22,10,ok (checked by eye),
 4-126,22,10,ok (checked by eye),
 4-127,22,10,ok (checked by eye),
 4-128,22,10,ok (checked by eye),
 4-129,22,17,ok (automatic),
-4-130,22,17,ok (automatic),
+4-130,22,17,error,a=\frac{A_{s}f_{ds}}{0.85bf_{dc}^{\prime}}
 4-131,22,17,ok (automatic),
 4-132,22,17,error,"p_b = [0.85 K_1 f'dc / f_ds][87,000/(87,000 + f_ds)]"
 4-133,22,18,ok (automatic),
@@ -362,7 +362,7 @@ number,batch,page,verdict,correct_text_from_pdf
 4-148,22,25,ok (automatic),
 4-149,22,25,error,A_{(t)H}=\frac{\left(v_{(tu)H}-v_{tc}\right)bh^{2}s}{3\phi\alpha_{t}b_{t}h_{t}f_{dy}}
 4-150a,22,25,ok (automatic),
-4-150b,22,25,ok (automatic),
+4-150b,22,25,missed,\alpha_{t}=0.66+0.33\left(b_{t}/h_{t}\right)\leq1.50\ \text{for}\ h_{t}\geq b_{t}
 4-151a,22,26,ok (automatic),
 4-151b,22,26,error,A_l = [400 b s/f_dy · v_tu/(v_tu + v_u) - 2A_t] [(b_t + h_t)/s]
 4-152,22,30,ok (automatic),
@@ -514,7 +514,7 @@ number,batch,page,verdict,correct_text_from_pdf
 6-14,32,3,error,M_u = A_ps f_ps (d_p - a/2) + A_s f_dy (d - a/2)
 6-15,32,3,ok (automatic),
 6-16,32,4,error,f_{ps}=f_{pu}\left\{1-\frac{\gamma_{p}}{\beta_{1}}\left[p_{p}\frac{f_{pu}}{f_{dc}^{\prime}}+\frac{df_{dy}}{d_{p}f_{dc}^{\prime}}\left(p-p^{\prime}\right)\right]\right\}
-6-17,32,4,ok (automatic),
+6-17,32,4,error,p_{p}=A_{ps}/bd_{p}
 6-18,32,4,ok (automatic),
 6-19,32,4,error,p^{\prime}=A_{s}^{\prime}/bd
 6-20,32,5,error,p_p f_pu/f'dc + d f_dy/(d_p f'dc) (p - p') >= 0.17
