@@ -25,14 +25,14 @@ equation,batch,page,checked_in,finding,ocr_text,correct_text_from_pdf,note
 4-28,20,7,image equation (40),OCR ERROR,...-4[(1-B)^2+A^2]B^2-A^2)^{1/2}...,cos α = [-2B(1-B) ± ([2B(1-B)]^2 - 4[(1-B)^2 + A^2][B^2 - A^2])^1/2] / (2[(1-B)^2 + A^2]),Brackets around (B^2 - A^2) lost.
 4-84,20,49,image equation (40),OCR ERROR,r_u=6m[13I-1/2+...]/...,r_u = 6m[13I/x - 1/2 + (18I - 3.5x)/(4I - x - c)] / [32I^2 - 4Ix + cx - 4cI - c^2],"""/x"" lost after 13I."
 4-95,21,12,image equation (40),OCR ERROR,...r_up(X_m-X_1)-r,i_b^2/(2m_u) = r_u X_1 + (m_u/m_up) r_up (X_m - X_1),"Spurious ""- r"" at the end."
-4-98c,21,15,same block as an image equation,OCR ERROR,...[γ/H-L/H+(1-γ/H tanγ)]...,i_b^2 H/(p_H d_c^3 f_ds) = 450 (p_V/p_H) tan12° [10(K_LM)_u (L/H)/(y/H)^2 + 3(K_LM)_u^2 [Y/H - L/H + (1 - Y/H) tanγ/tan12°]],"Y read as γ (γ is also the angle), p_H as ρ_H, ""/tan12°"" lost."
-4-99,21,15,image equation (40),OCR ERROR,...287(p_V/ρ_H)3.33...[γ/H-L/H+4.70(1-γ/H)tanγ],i_b^2 H/(p_H d_c^3 f_ds) = 287 (p_V/p_H) [3.33 (K_LM)_u (L/H)/(y/H)^2 + 4.70 (K_LM)_u [Y/H - L/H + 4.70 (1 - Y/H) tanγ]],"Y read as γ, p_H as ρ_H, outer bracket lost."
+4-98c,21,15,same block as an image equation,OCR ERROR,...[γ/H-L/H+(1-γ/H tanγ)]...,i_b^2 H/(p_H d_c^3 f_ds) = 450 (p_V/p_H) tan12° [10(K_LM)_u (L/H)/(y/H)^2 + 3(K_LM)_u^2 [Y/H - L/H + (1 - (Y/H)(tanγ/tan12°))]],"Y read as γ (γ is also the angle), p_H as ρ_H, ""/tan12°"" lost. Likely typo in the published guide: the round bracket closes after tanγ/tan12° instead of after Y/H. 4-98b gives (1 - Y/H) tanγ/tan12°. Kept as printed. For calculations use 4-98b, or this equation with (1 - Y/H) tanγ/tan12°."
+4-99,21,15,image equation (40),OCR ERROR,...287(p_V/ρ_H)3.33...[γ/H-L/H+4.70(1-γ/H)tanγ],i_b^2 H/(p_H d_c^3 f_ds) = 287 (p_V/p_H) 3.33 (K_LM)_u (L/H)/(y/H)^2 + 4.70 (K_LM)_u [Y/H - L/H + 4.70 (1 - Y/H) tanγ],"Y read as γ, p_H as ρ_H. Likely typo in the published guide: no outer bracket after 287 (p_V/p_H), and 4.70 (K_LM)_u is printed where 4-98b gives (K_LM)_u^2. Kept as printed. For calculations use 4-98b, or 287 (p_V/p_H) [3.33 (K_LM)_u (L/H)/(y/H)^2 + (K_LM)_u^2 [Y/H - L/H + 4.70 (1 - Y/H) tanγ]], which agrees with 4-98b within 0.1 %."
 4-111,21,21,image equation (40),OCR ERROR,C_1=(X_m/X_1)C_1,C'_1 = (X_m/X_1) C_1,Prime lost (equation becomes an identity).
 4-132,22,17,image equation (40),OCR ERROR,p_b=[0.85K_1f_dc/f_ds][87.000/(87.000+f_ds)],"p_b = [0.85 K_1 f'dc / f_ds][87,000/(87,000 + f_ds)]","87,000 read as 87.000; prime lost."
-4-136,22,18,image equation (40),OCR ERROR,...[f'_dc/(f_ds d)][...],"p - p' <= 0.85 K_1 [f'dc d'/(f_ds d)][87,000/(87,000 - f_ds)]",d' lost from the numerator.
+4-136,22,18,image equation (40),OCR ERROR,...[f'_dc/(f_ds d)][...],"p - p' <= 0.85 K_1 [f'dc d'/(f_ds d)][87,000/(87,000 - f_ds)]","d' lost from the numerator. Likely typo in the published guide: <= is probably >=, as in 4-18; the text below the equation limits the moment when p - p' is less than this value. Kept as printed."
 4-166,22,39,image equation (40),OCR ERROR,...]^{1/2}-(0.85e/D-0.38)^2,P_u = 0.85 f'dc D^2 [[(0.85e/D - 0.38)^2 + P_T m D_s/(2.5D)]^1/2 - (0.85e/D - 0.38)],Last term wrongly squared; outer bracket wrong.
 4-190,23,13,image equation (40),OCR ERROR,...+m_u v_t^2/2,i_b^2/(2m_u) = r_u X_1 + [m_u/m_up] r_up (X_u - X_1) + m_u v_f^2/2,v_f read as v_t.
-4-192,23,14,image equation (40),OCR ERROR,t_u=i_b/m_u+[m_up/(m_u r_up)-1/r_u[...]^{1/2}-m_u/r_up v_f],t_u = i_b/m_u + [m_up/(m_u r_up) - 1/r_u][i_b^2 - 2 m_u r_u X_1]^1/2 - (m_u/r_up) v_f,Bracket closes in the wrong place.
+4-192,23,14,image equation (40),OCR ERROR,t_u=i_b/m_u+[m_up/(m_u r_up)-1/r_u[...]^{1/2}-m_u/r_up v_f],t_u = i_b/m_u + [m_up/(m_u r_up) - 1/r_u][i_b^2 - 2 m_u r_u X_1]^1/2 - (m_u/r_up) v_f,"Bracket closes in the wrong place. Likely typo in the published guide: the first term i_b/m_u is probably i_b/r_u, as in 3-95 and 4-193; i_b/m_u is a velocity, not a time. Kept as printed."
 4-202,23,31,image equation (40),OCR ERROR,"X_f=X_f[4,000/f_c]^{1/2}","X'_f = X_f [4,000/f'_c]^1/2",Primes lost (identity).
 6-24,32,6,image equation (40),OCR ERROR,...(p-p)<=0.36β_1,p_p f_ps/f'dc + d f_dy/(d_p f'dc) (p - p') <= 0.36 β_1,Prime lost: (p - p) is always zero.
 6-25,32,6,image equation (40),OCR ERROR,...(p_w-p_w)<=0.36β_1,p_pw f_ps/f'dc + d f_dy/(d_p f'dc) (p_w - p'_w) <= 0.36 β_1,Prime lost; primes on f'dc lost.
@@ -52,7 +52,7 @@ equation,batch,page,checked_in,finding,ocr_text,correct_text_from_pdf,note
 3-65,13,15,"close, flagged (59)",OCR ERROR,F-k J x_{t-1}+... J-c J v_{t-1}+... J=Ma,F - k[x_{t-1} + 1/2(v_t + v_{t-1})Δt] - c[v_{t-1} + 1/2(a_t + a_{t-1})Δt] = Ma,"Square brackets read as ""J""."
 3-66,13,15,"close, flagged (59)",OCR ERROR,a=1/(m+γ_2cΔt+γ_4kΔt^2)[...γ_4...γ_2...],a = 1/(m + ½cΔt + ¼kΔt^2) [F - k(x_{t-1} + v_{t-1}Δt + ¼ a_{t-1}Δt^2) - c(v_{t-1} + ½ a_{t-1}Δt)],½ and ¼ read as γ_2 and γ_4.
 3-68,13,16,"close, flagged (59)",OCR ERROR,a_t=1/(m_+(cΔt))[...],a_t = 1/(m + (cΔt)/2) [F - R - c[v_{t-1} + Δt a_{t-1}/2]],"""/2"" lost in the denominator."
-3-75,13,18,"close, flagged (59)",OCR ERROR,a_3=(1/2)[a_3+a_3+(a_3-a_3)(Δt/Δt)^2],"a_3 = (1/2)[a_3 + a_3"" + (a_3' - a_3"")(Δt'/Δt)^2]",Primes lost (equation meaningless).
+3-75,13,18,"close, flagged (59)",OCR ERROR,a_3=(1/2)[a_3+a_3+(a_3-a_3)(Δt/Δt)^2],"a_3 = (1/2)[a_3 + a_3"" + (a_3' - a_3"")(Δt'/Δt)^2]","Primes lost (equation meaningless). Likely typo in the published guide: the first term in the bracket is probably a_3' (prime missing): with Δt' = 0 the equation should give (1/2)(a_3' + a_3''), the average named in the text above it, and with Δt' = Δt it should give a_3'. Kept as printed."
 4-6,19,44,"close, flagged (59)",OCR ERROR,n=E\sqrt{E_0},n = E_s/E_c,
 4-14,20,3,"close, flagged (59)",OCR ERROR,"p_b=(0.85K_1f'_dc)_{187}'(87,000/(87,000+f_ds))","p_b = (0.85 K_1 f'dc/f_ds)[87,000/(87,000 + f_ds)]","""/f_ds"" read as ""187""."
 4-45b,20,31,"close, flagged (59)",OCR MISSED,(no OCR formula),V_dv = 3 r_u y (1 - d_e/y)^2 / (5 - 4 d_e/y),
@@ -114,7 +114,7 @@ equation,batch,page,checked_in,finding,ocr_text,correct_text_from_pdf,note
 2-46,7,48,letter check,minor (OCR usable),V_s=V_o e^...,v_s = v_o e^-[12 k_v R_f],Lower-case v read as V.
 3-16,11,36,letter check,minor (OCR usable),Settor,r_u(Sector I) = r_u(Sector II),Typo in a word.
 3-53,13,7,letter check,minor (OCR usable),K_LM=10ad-mass factor=K_M/K_L,K_LM = load-mass factor = K_M/K_L,"""load"" read as ""10ad""."
-4-91,20,53,letter check,minor (OCR usable),\mathcal{O}_m=tan^{-1}(...),θ_m = tan^-1((X_m - X_DL)/L_s),θ read as a script O.
+4-91,20,53,letter check,minor (OCR usable),\mathcal{O}_m=tan^{-1}(...),Θ_m = tan^-1((X_m - X_DL)/L_s),Capital Θ read as a script O.
 4-181a,23,5,letter check,minor (OCR usable),W_adi,W_adj = B_f C_f W,j read as i.
 2-40,7,46,name/prime check,OCR ERROR,,W_{f}^{\prime}=16W_{c}/N_{T}=2M_{A}^{2},prime lost on W'_f
 3-41,13,3,name/prime check,OCR ERROR,,K_{L}=F_{E}/F,F_E read as F_F
@@ -132,7 +132,7 @@ equation,batch,page,checked_in,finding,ocr_text,correct_text_from_pdf,note
 4-69,20,44,name/prime check,minor (OCR usable),,m_{16}^{-}=0.75\left(0.75-0.10\alpha_{ecL}^{\prime}\right)M_{OL}/\left(H/2\right),stray accent
 4-70,20,44,name/prime check,minor (OCR usable),,m_{17}^{-}=0.75\left(0.65\right)M_{OL}/\left(H/2\right),stray accent
 4-90,20,53,name/prime check,minor (OCR usable),,r_{avail}=r_{u}-r_{DL}\frac{f_{ds}}{f_{y}},stray accent
-4-98a,21,15,name/prime check,OCR ERROR,,i_{b}^{2}=2\left(225d_{c}\right)\left(K_{LM}\right)_{u}\left[\frac{10p_{V}d_{c}^{2}f_{ds}}{y^{2}}\right]L\tan12^{\circ}+\frac{\left(K_{LM}\right)_{u}}{0.66}\left[\frac{2p_{V}d_{c}^{2}f_{ds}}{H^{2}}\right]\left[Y\tan12^{\circ}+\left(H-y\right)\tan\gamma-L\tan12^{\circ}\right],p_V read as p_v; table held only the second line
+4-98a,21,15,name/prime check,OCR ERROR,,i_{b}^{2}=2\left(225d_{c}\right)\left(K_{LM}\right)_{u}\left[\frac{10p_{V}d_{c}^{2}f_{ds}}{y^{2}}\right]L\tan12^{\circ}+\frac{\left(K_{LM}\right)_{u}}{0.66}\left[\frac{2p_{V}d_{c}^{2}f_{ds}}{H^{2}}\right]\left[Y\tan12^{\circ}+\left(H-y\right)\tan\gamma-L\tan12^{\circ}\right],"p_V read as p_v; table held only the second line. Likely typo in the published guide: an outer bracket around both terms after 2(225 d_c)(K_LM)_u is missing; with it the equation agrees with 4-98b (within 0.1 %), without it the second term is too small. Kept as printed."
 4-98b,21,15,name/prime check,OCR ERROR,,i_{b}^{2}=2\left(225d_{c}\right)p_{V}d_{c}^{2}f_{ds}\tan12^{\circ}\left[\frac{10\left(K_{LM}\right)_{u}L}{y^{2}}+\frac{3\left(K_{LM}\right)_{u}^{2}}{H^{2}}\left(y-L+\frac{\left(H-y\right)\tan\gamma}{\tan12^{\circ}}\right)\right],p_V read as p_v
 4-105,21,17,name/prime check,OCR ERROR,,p_{H}d_{c}^{3}=\frac{i_{b}^{2}H}{C_{u}f_{ds}},i_b read as I_b; stray accents
 4-109,21,20,name/prime check,OCR ERROR,,C_{u}^{\prime}=C_{1}+\frac{X_{m}-X_{1}}{X_{u}-X_{1}}\left(C_{u}-C_{1}\right),prime lost on C'_u
@@ -148,7 +148,7 @@ equation,batch,page,checked_in,finding,ocr_text,correct_text_from_pdf,note
 6-21,32,5,name/prime check,OCR ERROR,,f_{ps}=f_{pu}\left[1-\frac{\gamma_{p}}{\beta_{1}}p_{p}\frac{f_{pu}}{f_{dc}^{\prime}}\right],p_p read as rho_p; prime lost
 6-28,32,8,name/prime check,OCR ERROR,,M_{u}^{-}=A_{s}^{-}f_{dy}\left(d^{-}-a^{-}/2\right),minus superscripts lost; f_dy read as f_dv
 6-29,32,8,name/prime check,OCR ERROR,,0.85f_{dc}^{\prime}-0.45f_{c}^{\prime}=0.85f_{dc}^{\prime}-0.45f_{dc}^{\prime}/DIF=0.47f_{dc}^{\prime},primes lost
-6-30,32,9,name/prime check,minor (OCR usable),,A_{s}^{-}\leq\left[\frac{\left(0.85f_{dc}^{\prime}-d_{1}\right)\beta}{f_{dy}}\right]\left[\frac{\left(87000-nf\right)bd^{-}}{87000-nf+f_{dy}}\right],prime shown as *
+6-30,32,9,name/prime check,minor (OCR usable),,A_{s}^{-}\leq\left[\frac{\left(0.85f_{dc}^{\prime}-d_{1}\right)\beta}{f_{dy}}\right]\left[\frac{\left(87000-nf\right)bd^{-}}{87000-nf+f_{dy}}\right],"prime shown as *. Likely typo in the published guide: d_1 is probably f, the concrete compression due to prestress, which is defined below the equation (d_1 is not); 0.85 f'dc - f then gives the 0.47 f'dc of 6-31. Kept as printed."
 2-2,2,37,missing-equation check,OCR MISSED,,t_{o}=2i_{r}/p_{r},equation number not captured by OCR; read from rendered page
 2-4,2,43,missing-equation check,OCR MISSED,,t_{g}=2i_{g}/P_{g},equation number not captured by OCR; read from rendered page
 2-7,2,50,missing-equation check,OCR MISSED,,t_{of}^{-}=2i^{-}/P^{-},equation number not captured by OCR; read from rendered page
@@ -178,7 +178,7 @@ equation,batch,page,checked_in,finding,ocr_text,correct_text_from_pdf,note
 4-94,20,56,missing-equation check,OCR MISSED,,M_{y}=(V_{1}-V_{3})(c/2),equation number not captured by OCR; read from rendered page
 4-96,21,12,missing-equation check,OCR MISSED,,\frac{i_{b}^{2}}{2m_{u}}=r_{u}X_{m},equation number not captured by OCR; read from rendered page
 4-104,21,16,missing-equation check,OCR MISSED,,p_{H}d_{c}^{3}=\frac{i_{b}^{2}H}{C_{1}f_{ds}},equation number not captured by OCR; read from rendered page
-4-114,21,22,missing-equation check,OCR MISSED,,\frac{i_{b}^{2}H}{2m_{a}}=\frac{r_{u}X_{E}}{2}+\frac{m_{a}}{m_{u}}r_{u}(X_{m}-X_{E}),equation number not captured by OCR; read from rendered page
+4-114,21,22,missing-equation check,OCR MISSED,,\frac{i_{b}^{2}H}{2m_{a}}=\frac{r_{u}X_{E}}{2}+\frac{m_{a}}{m_{u}}r_{u}(X_{m}-X_{E}),"equation number not captured by OCR; read from rendered page. Likely typo in the published guide: i_b^2 H/(2 m_a) is probably i_b^2/(2 m_a), as in 4-95 and 4-96; with H the units of the two sides differ. Kept as printed."
 4-119,21,24,missing-equation check,OCR MISSED,,v_{uV}=C_{V}p_{V}f_{ds},equation number not captured by OCR; read from rendered page
 4-120,21,24,missing-equation check,OCR MISSED,,V_{s}=C_{s}\frac{pd_{c}^{2}f_{ds}}{L},equation number not captured by OCR; read from rendered page
 4-137,22,19,missing-equation check,OCR MISSED,,M_{u}=A_{s}f_{ds}d_{c},equation number not captured by OCR; read from rendered page
@@ -207,3 +207,88 @@ equation,batch,page,checked_in,finding,ocr_text,correct_text_from_pdf,note
 5-63,29,3,missing-equation check,OCR MISSED,,f_{d}=1.7(DIF)f_{s},equation number not captured by OCR; read from rendered page
 6-10,31,34,missing-equation check,OCR MISSED,,I_{a}=\frac{I_{n}+I_{c}}{2},equation number not captured by OCR; read from rendered page
 6-50,33,10,missing-equation check,OCR MISSED,,r_{s}=0.876r_{u},equation number not captured by OCR; read from rendered page
+2-50,7,50,PDF comparison,OCR ERROR,t_c=0.75(d_i+2t_c)-0.5d_i,t_{c}^{\prime}=0.75\left(d_{i}+2t_{c}\right)-0.5d_{i}^{\prime},primes lost on t'_c and d'_i
+2-72,7,59,PDF comparison,pairing (OCR correct),v_y=v_o sin α_o (2-73 paired by mistake),v_{x}=v_{o}\cos\alpha_{o},OCR block holds 2-72 and 2-73 as two lines; the 2-73 line was used for both.
+2-66,7,57,PDF comparison,PDF text split (OCR correct),V_o=(1000/12)[T/p_f]^{1/2}[...],V_o = (1000/12) [T/p_f]^1/2 [C_1 + (C_2 i b_f / (A [ρ_f T]^1/2)) (2L_f/b_f)^0.3],"Typo in the published guide: the first bracket prints p_f where the fragment mass density ρ_f is meant (as in the second bracket and the symbol list). Kept as printed; use ρ_f in calculations. PDF text layer splits 0.3 into ""0 3""."
+2-70,7,59,PDF comparison,PDF text split (OCR correct),a_x=A_D C_D ä_o [v_x^2+v_y^2] cos α/2M,a_x = A_D C_D ä_o [v_x^2 + v_y^2] cos α/2M,Typo in the published guide: prints ä_o where the air density ρ_o is meant (as in 2-71 and the symbol list). Kept as printed; use ρ_o in calculations. PDF text layer drops α.
+3-20,11,38,PDF comparison,pairing (OCR correct),X_m=(H tan Θ_v)/2 (3-19 paired by mistake),X_{1}=\left(H\tan\Theta_{max}\right)/2,Real OCR block matches the PDF.
+3-30,11,41,PDF comparison,pairing (OCR correct),K_ep=(r_u-r_e)/(X_p-X_e) (3-29 paired by mistake),K_{ep}=\left(r_{ep}-r_{e}\right)/\left(X_{ep}-X_{e}\right),Real OCR block matches the PDF.
+3-31,11,41,PDF comparison,pairing (OCR correct),K_ep=(r_ep-r_e)/(X_ep-X_e) (3-30 paired by mistake),K_{ep}^{\prime}=\left(r_{u}-r_{ep}\right)/\left(X_{p}-X_{ep}\right),Real OCR block matches the PDF.
+3-71a,13,17,PDF comparison,pairing (OCR correct),v_n^+=v_n^-+a_n(Δt) (3-70 paired by mistake),x_{n}-x_{n-1}=v_{n}^{-}\left(\Delta t\right),Real OCR block (3-71a and 3-71b together) matches the PDF.
+3-71b,13,17,PDF comparison,pairing (OCR correct),v_n^+=v_n^-+a_n(Δt) (3-70 paired by mistake),x_{n+1}-x_{n}=v_{n}^{+}\left(\Delta t\right),Real OCR block (3-71a and 3-71b together) matches the PDF.
+3-76a,13,19,PDF comparison,minor (OCR usable),(blank),F_{1}+R_{2}-R_{1}=M_{1}a_{1},"Only the block ending was used, so the equation was blank; OCR also shows a stray bar on a_1."
+3-76b,13,19,PDF comparison,minor (OCR usable),(blank),F_{2}-R_{2}=M_{2}a_{2},"Only the block ending was used, so the equation was blank; OCR also shows a stray bar on a_2."
+3-77a,13,19,PDF comparison,pairing (OCR correct),(blank),a_{1}=F_{1}/M_{1}+R_{2}/M_{1}-R_{1}/M_{1},"Only the block ending was used, so the equation was blank; real OCR line matches the PDF."
+3-77b,13,19,PDF comparison,pairing (OCR correct),(blank),a_{2}=F_{2}/M_{2}-R_{2}/M_{2},"Only the block ending was used, so the equation was blank; real OCR line matches the PDF."
+4-21,20,5,PDF comparison,minor (OCR usable),v_u=V_u/bd_c (4-22 paired by mistake),v_{u}=V_{u}/bd,Type I sections use d; d_c is for Types II and III (4-22). Real OCR block has stray letters after bd.
+4-53,20,43,PDF comparison,OCR ERROR,m_2^+=0.40(0.63-0.28α_ecH)M_OH/(L-H/2),m_{2}^{+}=0.40\left(0.63-0.28\alpha_{ecH}^{\prime}\right)M_{OH}/\left(L-H/2\right),prime lost on α'_ecH
+4-125,22,10,PDF comparison,pairing (OCR correct),T_s/(12W^{1/3}) (4-126 paired by mistake),\overline{T}_{c}=\frac{T_{c}}{12W^{1/3}},OCR block holds 4-125 to 4-128; the 4-126 line was used.
+4-130,22,17,PDF comparison,OCR ERROR,a=A_s f_ds/(0.85 b f_dc),a=\frac{A_{s}f_{ds}}{0.85bf_{dc}^{\prime}},prime lost on f'dc
+4-150b,22,25,PDF comparison,OCR MISSED,α_t=0.66+0.33(h_t/b_t)... (4-150a paired by mistake),\alpha_{t}=0.66+0.33\left(b_{t}/h_{t}\right)\leq1.50\ \text{for}\ h_{t}\geq b_{t},"The PDF prints the same condition, h_t >= b_t, for both 4-150a and 4-150b. Probably a typo in the published guide: h_t <= b_t is expected here. Kept as printed."
+6-17,32,4,PDF comparison,OCR ERROR,p=A_s/bd (6-18 paired by mistake),p_{p}=A_{ps}/bd_{p},OCR block holds 6-17 to 6-19; the 6-18 line was used. In the OCR line itself d_p is read as d_ps.
+3-70,13,17,PDF comparison,minor (OCR usable),v_n^+=v_n^-+ā_n(Δt),v_{n}^{+}=v_{n}^{-}+a_{n}\left(\Delta t\right),stray bar on a_n
+4-54,20,43,PDF comparison,OCR ERROR,m_3=0.25(0.75-0.10α'_ecH)M_OH/(L-H/2),m_{3}^{-}=0.25\left(0.75-0.10\alpha_{ecH}^{\prime}\right)M_{OH}/\left(L-H/2\right),minus superscript (negative moment) lost on m_3^-
+4-55,20,43,PDF comparison,OCR ERROR,m_4=0.25(0.65)M_OH/(L-H/2),m_{4}^{-}=0.25\left(0.65\right)M_{OH}/\left(L-H/2\right),minus superscript (negative moment) lost on m_4^-
+4-58,20,43,PDF comparison,OCR ERROR,m_7=0.75(0.75-0.10α'_ecH)M_OH/(H/2),m_{7}^{-}=0.75\left(0.75-0.10\alpha_{ecH}^{\prime}\right)M_{OH}/\left(H/2\right),minus superscript (negative moment) lost on m_7^-
+4-127,22,10,PDF comparison,OCR ERROR,"double bar on the left, bar on i_ba on the right",\overline{i}_{ba}=\frac{i_{ba}}{W^{1/3}},Only the left side (scaled impulse) has a bar in the PDF.
+4-128,22,10,PDF comparison,OCR ERROR,"double bar on the left, bar on i_a on the right",\overline{i}_{a}=\frac{i_{a}}{W^{1/3}},Only the left side (scaled impulse) has a bar in the PDF.
+6-15,32,3,PDF comparison,minor (OCR usable),ā=(A_ps f_ps+A_s f_dy)/(0.85 f'dc b),a=\frac{\left(A_{ps}f_{ps}+A_{s}f_{dy}\right)}{0.85f_{dc}^{\prime}b},stray bar on a
+2-3,2,42,PDF comparison,OCR ERROR,0\leq A_{f}\lambda^{2/3}\leq0.022,0\leq A_{f}/V^{2/3}\leq0.022,/V read as lambda
+2-11,2,51,PDF comparison,OCR ERROR,t_{r f}=2i_{r u}/P_{r u},t_{rf}=2i_{r\alpha}/P_{r\alpha},subscript r-alpha read as ru
+2-35,7,44,PDF comparison,minor (OCR usable),W_{c}=W_{C O}+W_{C I}+W_{A} W_{c}=W_{C O}+W_{C I}+W_{A},W_{c}=W_{CO}+W_{CI}+W_{A},equation repeated twice
+2-57,7,54,PDF comparison,OCR ERROR,v(T_{3})=\int(T_{3}/t_{a})d t=\frac{A}{M}\int(T_{3}/t_{a})p(t)d t=\frac{A}{M}i_{d},"v\left(T_{3}\right)=\int\left(T_{3}/t_{a}\right)a\,dt=\frac{A}{M}\int\left(T_{3}/t_{a}\right)p\left(t\right)dt=\frac{A}{M}i_{d}",acceleration a lost in the first integral
+3-3,11,34,PDF comparison,OCR ERROR,\Sigma M_{N}+\Sigma M_{o}=R c=r_{u}A c,\Sigma M_{N}+\Sigma M_{p}=Rc=r_{u}Ac,M_p read as M_o
+3-6,11,35,PDF comparison,OCR ERROR,C_{I}=\gamma/3,C_{I}=y/3,y read as gamma
+3-18,11,37,PDF comparison,OCR ERROR,\Sigma M_{N}+\Sigma M_{n}=r_{u}A c+M_{c},\Sigma M_{N}+\Sigma M_{p}=r_{u}Ac+M_{c},M_p read as M_n
+3-36,11,43,PDF comparison,OCR ERROR,K_{E}=r_{u}X_{E},K_{E}=r_{u}/X_{E},division sign lost
+3-38,11,44,PDF comparison,OCR ERROR,V_{s V}=3r_{u}\gamma/5,V_{sV}=3r_{u}y/5,y read as gamma
+3-44b,13,4,PDF comparison,OCR ERROR,\phi(x)=2x/L,\phi\left(x\right)=2x/L\quad x<L/2,condition x < L/2 lost
+3-47,13,5,PDF comparison,OCR ERROR,K_{M}=M_{F}/M,K_{M}=M_{E}/M,M_E read as M_F
+3-50,13,6,PDF comparison,OCR ERROR,K_{R}=R_{F}/R,K_{R}=R_{E}/R,R_E read as R_F
+3-52b,13,7,PDF comparison,OCR ERROR,F-R=(K_M/K_I)\mathrm{Ma},F-R=\left(K_{M}/K_{L}\right)Ma,K_L read as K_I
+3-54,13,7,PDF comparison,OCR ERROR,f-r=K_{IM}ma=m_{e}a,f-r=K_{LM}ma=m_{e}a,K_LM read as K_IM
+3-86a,13,28,PDF comparison,minor (OCR usable),\boldsymbol{\mathsf{Y}}=\boldsymbol{\mathsf{e}}^{I n Y},Y=e^{\ln Y},ln read as In
+3-97,13,32,PDF comparison,minor (OCR usable),t_{m}(appox)=\frac{i_{b}}{r_{u}}\left[3-\frac{m_{u}}{2m_{a}}\right]+\frac{1}{r_{u}}\left[\frac{m_{u}}{2m_{a}}-1\right]\left[9i_{b}^{2}-6m_{a}r_{u}X_{E}\right]^{1/2},t_{m}\left(approx\right)=\frac{i_{b}}{r_{u}}\left[3-\frac{m_{u}}{2m_{a}}\right]+\frac{1}{r_{u}}\left[\frac{m_{u}}{2m_{a}}-1\right]\left[9i_{b}^{2}-6m_{a}r_{u}X_{E}\right]^{1/2},approx read as appox
+4-15,20,3,PDF comparison,OCR ERROR,M_{u}=f(A_{s}-A_{s}^{\prime})f_{d s}/b/(d-(a/2))+(A_{s}^{\prime}f_{d s}/b)(d-d^{\prime}),M_{u}=\left[\left(A_{s}-A_{s}^{\prime}\right)f_{ds}/b\right]\left[d-\left(a/2\right)\right]+\left(A_{s}^{\prime}f_{ds}/b\right)\left(d-d^{\prime}\right),square brackets read as f and /
+4-75,20,48,PDF comparison,OCR ERROR,E=\Sigma m\Theta I,E=\Sigma m\Theta l,l (length) read as I
+4-80,20,48,PDF comparison,OCR ERROR,\Sigma W=2(r_{u}\Delta V6)(32l^{2}-4l x+c x-4c l-c^{2}),\Sigma W=2\left(r_{u}\Delta/6\right)\left(32l^{2}-4lx+cx-4cl-c^{2}\right),/6 read as V6
+4-83,20,49,PDF comparison,OCR ERROR,\sum E=2\Delta m\left[\frac{13I}{x}-\frac{1}{2}+\frac{18I-3.5x}{4I-x-c}\right],\sum E=2\Delta m\left[\frac{13l}{x}-\frac{1}{2}+\frac{18l-3.5x}{4l-x-c}\right],l (length) read as I
+4-117,21,23,PDF comparison,OCR ERROR,v_{u}=C_{d}\rho f_{d s},v_{u}=C_{d}pf_{ds},p read as rho
+4-118,21,23,PDF comparison,OCR ERROR,v_{u H}=C_{H}\rho_{H}f_{d s},v_{uH}=C_{H}p_{H}f_{ds},p_H read as rho_H
+4-122,21,25,PDF comparison,OCR ERROR,V_{s V}=C_{s V}\frac{p_{v}d_{c}^{2}f_{d s}}{H},V_{sV}=C_{sV}\frac{p_{V}d_{c}^{2}f_{ds}}{H},p_V read as p_v
+4-148,22,25,PDF comparison,OCR ERROR,A_{(t)V}=\frac{\left(\boldsymbol{v}_{(t u)V}-\boldsymbol{v}_{t c}\right)b^{2}h s}{3\phi\alpha_{t}b_{t}h_{t}f_{d v}},A_{(t)V}=\frac{\left(v_{(tu)V}-v_{tc}\right)b^{2}hs}{3\phi\alpha_{t}b_{t}h_{t}f_{dy}},f_dy read as f_dv
+4-153,22,30,PDF comparison,OCR ERROR,T=A_{s c}f_{d v},T=A_{sc}f_{dy},f_dy read as f_dv
+4-160,22,37,PDF comparison,OCR ERROR,P_{u}=\frac{A_{s}f_{dy}}{\frac{e}{2d-h}+0.5}+\frac{bhf_{dc}}{\frac{3he}{d^{2}}+1.18},P_{u}=\frac{A_{s}f_{dy}}{\frac{e}{2d-h}+0.5}+\frac{bhf_{dc}^{\prime}}{\frac{3he}{d^{2}}+1.18},prime lost on f'dc
+4-162,22,39,PDF comparison,OCR ERROR,P_{u}=0.85f_{dc}^{'}bd\left[1-p-\frac{e^{'}}{d}+\left[\left(1-\frac{e^{'}}{d}\right)^2+2p\left(m-1\left(2-\frac{h}{d}\right)+\frac{e^{'}}{d}\right)\right]^{1/2}\right],P_{u}=0.85f_{dc}^{\prime}bd\left[1-p-\frac{e^{\prime}}{d}+\left[\left(1-\frac{e^{\prime}}{d}\right)^{2}+2p\left(\left(m-1\right)\left(2-\frac{h}{d}\right)+\frac{e^{\prime}}{d}\right)\right]^{1/2}\right],bracket after (m - 1) lost
+4-191,23,13,PDF comparison,minor (OCR usable),\frac{{{i}_{b}}^{2}}{2m_{u}}={{r}_{u}}{{X}_{u}}+\frac{m_{u}{{v}_{f}}^{2}}{2}=,\frac{i_{b}^{2}}{2m_{u}}=r_{u}X_{u}+\frac{m_{u}v_{f}^{2}}{2},stray = at the end
+4-208,23,35,PDF comparison,OCR ERROR,X_{s}=1.188~D^{-}d^{-}I n\left(1+2.16\times10^{-3}~v_{s}^{2}\right),X_{s}=1.188D\cdot d\cdot\ln\left(1+2.16\times10^{-3}v_{s}^{2}\right),multiplication dots read as minus superscripts; ln read as In
+5-8,27,36,PDF comparison,OCR ERROR,M_{\rho}=f_{d s}Z F,M_{p}=f_{ds}Z,M_p read as M_rho; stray F
+5-10,27,37,PDF comparison,OCR ERROR,K_{E}=163E/L^{3},K_{E}=163EI/L^{3},I lost
+5-12,27,37,PDF comparison,OCR ERROR,K_{E}=143E/L^{3},K_{E}=143EI/L^{3},I lost
+5-14,27,37,PDF comparison,OCR ERROR,K_{E}=300E/L^{3},K_{E}=300EI/L^{3},I lost
+5-20,27,42,PDF comparison,OCR ERROR,\beta\frac{I_{cr}}{r_{y}}=\frac{1375}{f_{ds}}+25\mathrm{when}1.0\geq\frac{M}{M_{p}}>-0.5,\beta\frac{l_{cr}}{r_{y}}=\frac{1375}{f_{ds}}+25\ \text{when}\ 1.0\geq\frac{M}{M_{p}}>-0.5,l_cr read as I_cr
+5-43,28,34,PDF comparison,OCR ERROR,"{F_{a}=} {{}\frac{\left(1-\left(K I/r\right)^{2}/2C_{c}^{2}\right)f_{d s}}{5/3+3\left(K I/r\right)/\left(8C_{c}\right)-\left(K I/r\right)^{3}/\left(8C_{c}^{3}\right)},\mathrm{a n d}}",F_{a}=\frac{\left(1-\left(Kl/r\right)^{2}/2C_{c}^{2}\right)f_{ds}}{5/3+3\left(Kl/r\right)/\left(8C_{c}\right)-\left(Kl/r\right)^{3}/\left(8C_{c}^{3}\right)},l (length) read as I
+5-64,29,7,PDF comparison,minor (OCR usable),\chi=0.30~W_{f}{}^{0.33}~V_{s}{}^{1.22},x=0.30W_{f}^{0.33}V_{s}^{1.22},x read as chi
+6-26,32,7,PDF comparison,OCR ERROR,I_{a}=(I_{a}+I_{c})/2,I_{a}=\left(I_{g}+I_{c}\right)/2,I_g read as I_a
+6-33,32,37,PDF comparison,OCR ERROR,w_{i}=T_{L}/I_{m},w_{i}=T_{I}/I_{m},T_I read as T_L. Printed T_I; probably the angular impulsive load T_i of 6-32. Printed w_i is the angular velocity. Kept as printed.
+6-38a,33,5,PDF comparison,minor (OCR usable),r_{\mathrm{e f f}}=r_{u}=C_{r}(t/b)^{2}\rho s i,r_{eff}=r_{u}=C_{r}\left(t/b\right)^{2}\ \text{psi},unit psi read as rho s i
+6-43,33,6,PDF comparison,minor (OCR usable),r_{\mathrm{e f f}}=0.4(r_{1}+r_{2}+r_{3}+r_{4}+0.5r_{u})\rho s i,r_{eff}=0.4\left(r_{1}+r_{2}+r_{3}+r_{4}+0.5r_{u}\right)\ \text{psi},unit psi read as rho s i
+6-48,33,8,PDF comparison,minor (OCR usable),"V_{y}=C_{y}r_{u}b\sin{(\pi y/a)}+r_{u}w,I b/i n","V_{y}=C_{y}r_{u}b\sin\left(\pi y/a\right)+r_{u}w,\ \text{lb/in}",unit lb/in read as I b/in
+6-49,33,9,PDF comparison,minor (OCR usable),"R=C_{R}r_{u}b^{2},I b","R=C_{R}r_{u}b^{2},\ \text{lb}",unit lb read as I b
+2-6,2,49,PDF comparison,minor (OCR usable),t_{o f}=2i/P …,t_{of}=2i/P,stray dots at the end
+2-16,2,59,PDF comparison,minor (OCR usable),K=\{A+\{B\times(L_{w}/L)^{C}\}\}\times D\times E\times P_{s o}^{1.025},K=\left\{A+\left[B\times\left(L_{w}/L\right)^{C}\right]\right\}\times D\times E\times P_{so}^{1.025},inner square bracket read as curly
+2-47,7,48,PDF comparison,OCR ERROR,k_{v}=0.5(A W_{f})\rho_{a}C_{D},k_{v}=0.5\left(A/W_{f}\right)\rho_{a}C_{D},division sign lost in A/W_f
+3-12,11,35,PDF comparison,OCR ERROR,C_{I I}=(1/3)(L/2)/2(H-y)+H//(H+H-y)=(L(3H-2y)//6(2H-y),C_{II}=\left(1/3\right)\left(L/2\right)\left[2\left(H-y\right)+H\right]/\left(H+H-y\right)=\left[L\left(3H-2y\right)\right]/6\left(2H-y\right),square brackets read as /
+3-45b,13,4,PDF comparison,minor (OCR usable),"\pmb{F}_{E}=\sum_{r=1}^{i}\pmb{F}_{r}\phi_{r},",F_{E}=\sum_{r=1}^{i}F_{r}\phi_{r},stray comma at the end
+3-49b,13,6,PDF comparison,minor (OCR usable),"{\cal M}_{E}=\sum_{r=1}^{i}{\cal M}_{r}{\phi_{r}}^{2},",M_{E}=\sum_{r=1}^{i}M_{r}\phi_{r}^{2},stray comma at the end
+4-78,20,48,PDF comparison,OCR ERROR,W_{I}=W_{III}=r_{u}x(L-x)(\varDelta2)+r_{u}x(x/2)(\varDelta3),W_{I}=W_{III}=r_{u}x\left(L-x\right)\left(\Delta/2\right)+r_{u}x\left(x/2\right)\left(\Delta/3\right),division signs lost in Delta/2 and Delta/3
+4-79,20,48,PDF comparison,OCR ERROR,W_{II}=W_{IV}=r_{u}c(L-x-c)(\varDelta2)+r_{u}(L-x-c)((L-x-c)/2)(2\varDelta3),W_{II}=W_{IV}=r_{u}c\left(L-x-c\right)\left(\Delta/2\right)+r_{u}\left(L-x-c\right)\left[\left(L-x-c\right)/2\right]\left(2\Delta/3\right),division signs lost in Delta/2 and 2 Delta/3
+4-198,23,31,PDF comparison,minor (OCR usable),"X_{f}=2.86\times10^{-3}d^{1.1}v_{s}^{0.9}\quad{f o r}\quad X_{f}\leq2d,",X_{f}=2.86\times10^{-3}d^{1.1}v_{s}^{0.9}\quad\text{for }X_{f}\leq2d,stray comma at the end
+5-4,27,20,PDF comparison,minor (OCR usable),f_{d v}=0.55f_{d s}……,f_{dv}=0.55f_{ds},stray dots at the end
+5-66,29,8,PDF comparison,OCR ERROR,V_{r}\Lambda V_{s}=[1-(V_{x}\Lambda V_{s})^{2}]^{1/2}/(1+t/d),V_{r}/V_{s}=\left[1-\left(V_{x}/V_{s}\right)^{2}\right]^{1/2}/\left(1+t/d\right),division signs read as Lambda
+3-14,11,35,PDF comparison,PDF text split (OCR correct),A_{I I}=1/2)(L/2)(H+H-y)=[L(2H-y)]/4,A_II = 1/2)(L/2)(H + H - y) = [L(2H - y)]/4,Likely typo in the published guide: the opening bracket before 1/2 is missing; (1/2)(L/2)(H + H - y) is meant. Kept as printed.
+3-78,13,20,PDF comparison,PDF text split (OCR correct),C_{c r}=2k M,C_cr = 2 kM,Likely typo in the published guide: the square root is missing. Critical damping of a single-degree-of-freedom system is 2 (kM)^1/2. Kept as printed; use 2 (kM)^1/2 in calculations.
+4-161,22,38,PDF comparison,PDF text split (OCR correct),P_{u}=\left[\frac{A_{st}f_{dy}}{\frac{3e}{D_{s}}+1.0}\right]+\left[\frac{A_{g}f_{dc}^{'}}{\frac{9.6D_{e}}{\left(0.8D+0.67D_{s}\right)^{2}}+1.18}\right],P_u = [A_st f_dy / (3e/D_s + 1.0)] + [A_g f'dc / (9.6 D_e / (0.8D + 0.67D_s)^2 + 1.18)],"Likely typo in the published guide: 9.6 D_e is printed with e as a subscript, but the symbol list defines D and not D_e; 9.6 D e (diameter times eccentricity) is probably meant. Kept as printed; confirm before use in calculations."
+6-37,32,38,PDF comparison,PDF text split (OCR correct),s<0.55f_{d y},s < 0.55 f_dy,Likely typo in the published guide: the Greek letter is missing; the shaft shear stress tau_s of 6-36 is meant. Kept as printed.
+4-20,20,4,PDF comparison,PDF text split (OCR correct),p_{s}=p_{c}^{\prime}=A/(b d),p_s = p'_c = A /(bd),"Likely typo in the published guide: A is printed with a gap where a subscript should be, as in 4-163; A_s is probably meant. Kept as printed."
+4-47a,20,32,PDF comparison,PDF text split (OCR correct),\frac{2}{3}V_{dh}\left(\frac{y}{2}-\frac{2d_{e}y}{L}\right)+V_{dh}\left(H-\frac{y}{2}\right)=r_{u}\left(\frac{L}{2}-d_{e}\right)\frac{1}{2}\left(H-y+H-\frac{2d_{e}y}{L}\right),(2/3) V_dh (y/2 - 2 d_e y/L) + V_dh (H - y/2) = r_u (L/2 - d_e)(1/2)(H - y + H - 2 d_ey/L),"Likely typo in the published guide: in the last term y is printed as part of the subscript (d_ey). Stored as 2 d_e y/L, as in the first term and in 4-47b."
